@@ -1,0 +1,35 @@
+{
+  "ariadnexl_version": "0.8.0",
+  "backend": "cuda-fp64",
+  "groups": 11492,
+  "contributions": 14574,
+  "parameters": 632,
+  "rank": 632,
+  "initial_objective": 10953542.370488603,
+  "objective": 1089038.7293763966,
+  "domain_fractions": [
+    0.5895781514539384,
+    0.4104218485460616
+  ],
+  "domain_fraction_standard_uncertainties": [
+    8.655750242261891e-05,
+    8.655750242261891e-05
+  ],
+  "same_parameters_max_abs_component_error": 1.6298145055770874e-09,
+  "same_parameters_max_abs_group_error": 1.6298145055770874e-09,
+  "same_parameters_max_abs_covariance_error": 2.5373295451476194e-17,
+  "same_parameters_max_abs_physical_covariance_error": 9.067487700357285e-19,
+  "same_parameters_max_relative_singular_value_error": 3.6137759451548845e-13,
+  "verified_start_count": 1,
+  "selected_start": "input",
+  "endpoint_comparison": {
+    "reference_backend": "cpp",
+    "reference_objective": 1089038.7311978545,
+    "max_fraction_change": 3.550615912395472e-08,
+    "max_fraction_su_change": 3.252302755178595e-11,
+    "max_coordinate_change_A": 2.020426244850349e-05,
+    "max_parameter_change_in_reference_su": 0.014442757394746842,
+    "alert_signatures_and_subjects_equal": true,
+    "alerts": 81
+  }
+}

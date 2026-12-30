@@ -1,0 +1,40 @@
+{
+  "ariadnexl_version": "0.8.0",
+  "backend": "rust-cpu",
+  "groups": 11492,
+  "contributions": 14574,
+  "parameters": 632,
+  "rank": 632,
+  "initial_objective": 42500.34268585288,
+  "objective": 42500.287581831115,
+  "domain_fractions": [
+    0.5901124280644497,
+    0.4098875719355503
+  ],
+  "domain_fraction_standard_uncertainties": [
+    0.0003895510525399042,
+    0.0003895510525399042
+  ],
+  "same_parameters_max_abs_component_error": 1.7462298274040222e-09,
+  "same_parameters_max_abs_group_error": 1.7462298274040222e-09,
+  "same_parameters_max_abs_covariance_error": 2.027593587819454e-16,
+  "same_parameters_max_abs_physical_covariance_error": 5.480303168735323e-18,
+  "same_parameters_max_relative_singular_value_error": 1.5942802633617248e-13,
+  "verified_weighting": {
+    "GooF": 1.9782493046637215,
+    "a": 0.05,
+    "anchor_scale": 27.587624508638502,
+    "archive": "weighting.json",
+    "b": 2.5,
+    "b_measured": 2.5,
+    "chi_squared": 42500.28758183112,
+    "chi_squared_sigma": 21300231.30224518,
+    "covariance": "conditional on the last frozen weights",
+    "cycles": 4,
+    "scheme": "frozen_weight_IRLS",
+    "units": "measured",
+    "wR2": 0.14232064984198675
+  },
+  "verified_start_count": 1,
+  "selected_start": "reweighted"
+}

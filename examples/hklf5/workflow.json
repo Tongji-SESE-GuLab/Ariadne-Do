@@ -1,0 +1,42 @@
+{
+  "steps": [
+    {
+      "id": "inputs",
+      "tool": "ariadne_inspect",
+      "arguments": {
+        "path": "model.cif", "hkl": "overlap.hkl", "hklf": 5,
+        "same_phase": true, "domain_fractions": "0.58962,0.41038"
+      }
+    },
+    {
+      "id": "fit",
+      "tool": "ariadne_refine",
+      "when": {"step": "inputs", "state": "ready"},
+      "arguments": {
+        "path": "model.cif", "hkl": "overlap.hkl", "hklf": 5,
+        "same_phase": true, "domain_fractions": "0.58962,0.41038",
+        "strategy": "multistart", "joint_backend": "auto", "out_dir": "fit"
+      }
+    },
+    {
+      "id": "overlap",
+      "tool": "ariadne_evidence",
+      "bindings": {"path": {"step": "fit", "artifact": "out_dir"}},
+      "arguments": {"topic": "observations", "group": 1}
+    },
+    {
+      "id": "uncertainty",
+      "tool": "ariadne_evidence",
+      "when": {"step": "fit", "state": "converged"},
+      "bindings": {"path": {"step": "fit", "artifact": "out_dir"}},
+      "arguments": {"topic": "covariance", "parameters": "Ni1.x,Ni1.y"}
+    },
+    {
+      "id": "review",
+      "tool": "ariadne_evidence",
+      "when": {"step": "fit", "state": "has_alerts"},
+      "bindings": {"path": {"step": "fit", "artifact": "out_dir"}},
+      "arguments": {"topic": "alerts", "level": "AB", "limit": 3}
+    }
+  ]
+}

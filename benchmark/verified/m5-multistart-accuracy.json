@@ -1,0 +1,35 @@
+{
+  "ariadnexl_version": "0.8.0",
+  "backend": "rust-cpu-mixed",
+  "groups": 11492,
+  "contributions": 14574,
+  "parameters": 632,
+  "rank": 632,
+  "initial_objective": 10946718.241063815,
+  "objective": 1089038.72940074,
+  "domain_fractions": [
+    0.5895781506950163,
+    0.4104218493049836
+  ],
+  "domain_fraction_standard_uncertainties": [
+    8.655750224806847e-05,
+    8.655750224806848e-05
+  ],
+  "same_parameters_max_abs_component_error": 1.0477378964424133e-09,
+  "same_parameters_max_abs_group_error": 1.3969838619232178e-09,
+  "same_parameters_max_abs_covariance_error": 2.536543392693449e-17,
+  "same_parameters_max_abs_physical_covariance_error": 9.19454264244543e-19,
+  "same_parameters_max_relative_singular_value_error": 7.502887200416808e-13,
+  "verified_start_count": 4,
+  "selected_start": "profile",
+  "endpoint_comparison": {
+    "reference_backend": "cpp",
+    "reference_objective": 1089038.7311978587,
+    "max_fraction_change": 3.47472372541624e-08,
+    "max_fraction_su_change": 3.234847708710048e-11,
+    "max_coordinate_change_A": 2.167025098596571e-05,
+    "max_parameter_change_in_reference_su": 0.015172837606026248,
+    "alert_signatures_and_subjects_equal": true,
+    "alerts": 81
+  }
+}

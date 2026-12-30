@@ -1,0 +1,41 @@
+[package]
+name = "ariadne-do"
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Single-crystal analysis and validation workbench, CLI, TUI and MCP"
+license = "MIT"
+
+[[bin]]
+name = "ariadne-do"
+path = "rust/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.28"
+html-escape = "0.2"
+nalgebra = {version = "0.33", features = ["serde-serialize"]}
+ratatui = {version = "0.29", default-features = false, features=["crossterm"]}
+regex = "1.11"
+rustfft = "6.4"
+serde = {version = "1.0", features=["derive"]}
+serde_json = {version = "1.0", features = ["raw_value","float_roundtrip"]}
+tempfile = "3.20"
+unicode-width = "0.2"
+wait-timeout = "0.2"
+
+[profile.release]
+strip = true
+codegen-units = 6
+
+[profile.dev]
+debug = 0
+
+[features]
+default = []
+# macOS uses Accelerate automatically. Elsewhere this links LP64 OpenBLAS.
+blas = []
+cuda = []
+# x86-64 GNU/Linux, with runtime AVX2 detection
+libmvec = []

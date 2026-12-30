@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "id": "isotropic",
+      "tool": "ariadne_solve",
+      "arguments": {
+        "path": "data.hkl",
+        "meta": "experiment.json",
+        "phasing": "patterson",
+        "adp": "isotropic",
+        "selection": 0.1,
+        "holdout": 0.1,
+        "seed": 1729,
+        "out_dir": "isotropic"
+      }
+    },
+    {
+      "id": "anisotropic",
+      "tool": "ariadne_solve",
+      "arguments": {
+        "path": "data.hkl",
+        "meta": "experiment.json",
+        "phasing": "patterson",
+        "adp": "anisotropic",
+        "selection": 0.1,
+        "holdout": 0.1,
+        "seed": 1729,
+        "out_dir": "anisotropic"
+      }
+    },
+    {
+      "id": "comparison",
+      "tool": "ariadne_compare_fits",
+      "bindings": {
+        "path": { "step": "anisotropic", "artifact": "out_dir" },
+        "reference": { "step": "isotropic", "artifact": "out_dir" }
+      },
+      "arguments": { "top": 5 }
+    }
+  ]
+}

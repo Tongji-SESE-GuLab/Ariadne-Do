@@ -1,0 +1,779 @@
+{
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "interface": "CLI",
+  "case": "10.1107/S2414314624000889",
+  "inputs": {
+    "path": "model.cif",
+    "hkl": "overlap.hkl",
+    "hklf": 5,
+    "same_phase": true,
+    "domain_fractions": "0.58962,0.41038",
+    "refine_fractions": true
+  },
+  "samples": [
+    {
+      "index": 0,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 784.144875,
+      "objective": 1089038.729376403,
+      "fractions": [
+        0.5895781514539382,
+        0.4104218485460617
+      ],
+      "su": [
+        8.655750242261849e-05,
+        8.65575024226185e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127106,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 15.097292,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1238842.3803540047,
+          1099059.5939470746,
+          1092768.4591539137,
+          1091855.9355151705,
+          1091314.4228661465,
+          1090959.9801560184,
+          1090717.9677802995,
+          1090368.7377221906,
+          1089871.2640878742,
+          1089692.4269482384,
+          1089431.937740277,
+          1089278.8709900067,
+          1089160.5918582433,
+          1089115.9972208247,
+          1089078.1513119915,
+          1089053.4171782024,
+          1089041.9552461228,
+          1089039.6193923422,
+          1089038.9420585828,
+          1089038.778699624,
+          1089038.7379271463,
+          1089038.730699935,
+          1089038.729576999,
+          1089038.729376403
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 43.579420000000006,
+          "forward_ms": 44.213291000000005,
+          "normal_ms": 63.30208400000001,
+          "preconditioner_product": "FP64",
+          "solve_ms": 3.7242500000000005
+        },
+        "optimization_ms": 140.10504200000003,
+        "parameter_count": 632,
+        "plan_ms": 5.219875,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 20.58975,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539382,
+              0.4104218485460617
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 140.10441600000001,
+            "objective": 1089038.729376403,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 145.33712500000001,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 184.831667,
+        "postcheck_and_export": 34.296375,
+        "prepare": 29.309375
+      }
+    },
+    {
+      "index": 0,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 250.218833,
+      "objective": 1089038.7294016818,
+      "fractions": [
+        0.5895781504307869,
+        0.4104218495692132
+      ],
+      "su": [
+        8.655750202873623e-05,
+        8.655750202873623e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141673213,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.020000000000003,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1239986.207880216,
+          1098908.2824829118,
+          1092620.1090939061,
+          1091733.8795715007,
+          1091200.0592070522,
+          1090867.1867753647,
+          1090653.8883860675,
+          1090292.5640736062,
+          1089794.4450268284,
+          1089596.5223959237,
+          1089327.056347777,
+          1089207.852296043,
+          1089111.7732378503,
+          1089078.7935064756,
+          1089052.8954692814,
+          1089044.399631748,
+          1089040.2340620612,
+          1089039.117064041,
+          1089038.810239377,
+          1089038.7445085745,
+          1089038.7315444865,
+          1089038.7297086073,
+          1089038.7294016818
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 47.275919,
+          "forward_ms": 44.57329099999999,
+          "normal_ms": 30.840626,
+          "preconditioner_product": "FP32",
+          "solve_ms": 2.8927919999999996
+        },
+        "optimization_ms": 99.94775,
+        "parameter_count": 632,
+        "plan_ms": 3.566083,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 20.651667,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504307869,
+              0.4104218495692132
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 99.94725,
+            "objective": 1089038.7294016818,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 103.524333,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 154.382709,
+        "postcheck_and_export": 65.052708,
+        "prepare": 22.039165999999998
+      }
+    },
+    {
+      "index": 0,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 40509.432792,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 40404.228084,
+        "postcheck_and_export": 73.403708,
+        "prepare": 24.450708000000002
+      }
+    },
+    {
+      "index": 1,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 85641.74470899999,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 85413.199875,
+        "postcheck_and_export": 186.79416600000002,
+        "prepare": 26.993292
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 1102.795042,
+      "objective": 1089038.7294016818,
+      "fractions": [
+        0.5895781504307869,
+        0.4104218495692132
+      ],
+      "su": [
+        8.655750202873623e-05,
+        8.655750202873623e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141673213,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 91.751166,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1239986.207880216,
+          1098908.2824829118,
+          1092620.1090939061,
+          1091733.8795715007,
+          1091200.0592070522,
+          1090867.1867753647,
+          1090653.8883860675,
+          1090292.5640736062,
+          1089794.4450268284,
+          1089596.5223959237,
+          1089327.056347777,
+          1089207.852296043,
+          1089111.7732378503,
+          1089078.7935064756,
+          1089052.8954692814,
+          1089044.399631748,
+          1089040.2340620612,
+          1089039.117064041,
+          1089038.810239377,
+          1089038.7445085745,
+          1089038.7315444865,
+          1089038.7297086073,
+          1089038.7294016818
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 218.25278999999998,
+          "forward_ms": 268.448252,
+          "normal_ms": 175.643042,
+          "preconditioner_product": "FP32",
+          "solve_ms": 20.137289000000003
+        },
+        "optimization_ms": 592.674833,
+        "parameter_count": 632,
+        "plan_ms": 14.313042,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 134.991792,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504307869,
+              0.4104218495692132
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 592.6735,
+            "objective": 1089038.7294016818,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 607.006167,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 852.345375,
+        "postcheck_and_export": 147.237333,
+        "prepare": 69.05675
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 985.416333,
+      "objective": 1089038.729376403,
+      "fractions": [
+        0.5895781514539382,
+        0.4104218485460617
+      ],
+      "su": [
+        8.655750242261849e-05,
+        8.65575024226185e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127106,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 85.852833,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1238842.3803540047,
+          1099059.5939470746,
+          1092768.4591539137,
+          1091855.9355151705,
+          1091314.4228661465,
+          1090959.9801560184,
+          1090717.9677802995,
+          1090368.7377221906,
+          1089871.2640878742,
+          1089692.4269482384,
+          1089431.937740277,
+          1089278.8709900067,
+          1089160.5918582433,
+          1089115.9972208247,
+          1089078.1513119915,
+          1089053.4171782024,
+          1089041.9552461228,
+          1089039.6193923422,
+          1089038.9420585828,
+          1089038.778699624,
+          1089038.7379271463,
+          1089038.730699935,
+          1089038.729576999,
+          1089038.729376403
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 126.70508200000002,
+          "forward_ms": 166.053123,
+          "normal_ms": 302.905083,
+          "preconditioner_product": "FP64",
+          "solve_ms": 9.522502999999999
+        },
+        "optimization_ms": 520.3511659999999,
+        "parameter_count": 632,
+        "plan_ms": 20.702167,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 81.383375,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539382,
+              0.4104218485460617
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 520.349875,
+            "objective": 1089038.729376403,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 541.12325,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 730.813708,
+        "postcheck_and_export": 159.825417,
+        "prepare": 69.99425
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 881.32975,
+      "objective": 1089038.729376403,
+      "fractions": [
+        0.5895781514539382,
+        0.4104218485460617
+      ],
+      "su": [
+        8.655750242261849e-05,
+        8.65575024226185e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127106,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 57.642625,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1238842.3803540047,
+          1099059.5939470746,
+          1092768.4591539137,
+          1091855.9355151705,
+          1091314.4228661465,
+          1090959.9801560184,
+          1090717.9677802995,
+          1090368.7377221906,
+          1089871.2640878742,
+          1089692.4269482384,
+          1089431.937740277,
+          1089278.8709900067,
+          1089160.5918582433,
+          1089115.9972208247,
+          1089078.1513119915,
+          1089053.4171782024,
+          1089041.9552461228,
+          1089039.6193923422,
+          1089038.9420585828,
+          1089038.778699624,
+          1089038.7379271463,
+          1089038.730699935,
+          1089038.729576999,
+          1089038.729376403
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 160.10962700000002,
+          "forward_ms": 183.28020999999995,
+          "normal_ms": 210.814001,
+          "preconditioner_product": "FP64",
+          "solve_ms": 8.682417000000001
+        },
+        "optimization_ms": 507.312875,
+        "parameter_count": 632,
+        "plan_ms": 16.077167,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 54.03425,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539382,
+              0.4104218485460617
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 507.312042,
+            "objective": 1089038.729376403,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 523.580875,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 648.959334,
+        "postcheck_and_export": 119.957208,
+        "prepare": 71.269125
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 1125.243375,
+      "objective": 1089038.7294016818,
+      "fractions": [
+        0.5895781504307869,
+        0.4104218495692132
+      ],
+      "su": [
+        8.655750202873623e-05,
+        8.655750202873623e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141673213,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 88.02799999999999,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488537,
+          1239986.207880216,
+          1098908.2824829118,
+          1092620.1090939061,
+          1091733.8795715007,
+          1091200.0592070522,
+          1090867.1867753647,
+          1090653.8883860675,
+          1090292.5640736062,
+          1089794.4450268284,
+          1089596.5223959237,
+          1089327.056347777,
+          1089207.852296043,
+          1089111.7732378503,
+          1089078.7935064756,
+          1089052.8954692814,
+          1089044.399631748,
+          1089040.2340620612,
+          1089039.117064041,
+          1089038.810239377,
+          1089038.7445085745,
+          1089038.7315444865,
+          1089038.7297086073,
+          1089038.7294016818
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "Accelerate",
+          "derivatives_ms": 236.400834,
+          "forward_ms": 294.53266400000007,
+          "normal_ms": 259.272041,
+          "preconditioner_product": "FP32",
+          "solve_ms": 18.774082999999997
+        },
+        "optimization_ms": 722.482041,
+        "parameter_count": 632,
+        "plan_ms": 16.043208,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 58.538833,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504307869,
+              0.4104218495692132
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488537,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 722.478125,
+            "objective": 1089038.7294016818,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 738.554833,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 899.046042,
+        "postcheck_and_export": 125.44287500000002,
+        "prepare": 74.443625
+      }
+    },
+    {
+      "index": 2,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 101606.501792,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 101388.476958,
+        "postcheck_and_export": 128.95820899999998,
+        "prepare": 69.38137499999999
+      }
+    }
+  ],
+  "summary": {
+    "cpu": {
+      "first_ms": 784.144875,
+      "median_ms": 881.32975,
+      "min_ms": 784.144875,
+      "max_ms": 985.416333,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    },
+    "cpu-mixed": {
+      "first_ms": 250.218833,
+      "median_ms": 1102.795042,
+      "min_ms": 250.218833,
+      "max_ms": 1125.243375,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    },
+    "ariadnexl": {
+      "first_ms": 40509.432792,
+      "median_ms": 85641.74470899999,
+      "min_ms": 40509.432792,
+      "max_ms": 101606.501792,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    }
+  }
+}

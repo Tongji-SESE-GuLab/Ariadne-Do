@@ -1,0 +1,330 @@
+{
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "interface": "CLI",
+  "case": "10.1107/S2414314624000889",
+  "inputs": {
+    "path": "model.cif",
+    "hkl": "overlap.hkl",
+    "hklf": 5,
+    "same_phase": true,
+    "domain_fractions": "0.58962,0.41038",
+    "refine_fractions": true
+  },
+  "samples": [
+    {
+      "index": 0,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 883.6764999999999,
+      "objective": 1089038.7295474429,
+      "fractions": [
+        0.5895781316715772,
+        0.4104218683284228
+      ],
+      "su": [
+        8.655749632269275e-05,
+        8.655749632269272e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010216823526584,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 18,
+        "algorithm": "Gauss-Newton preconditioned L-BFGS",
+        "components": 14574,
+        "final_normal_ms": 17.800041999999998,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488564,
+          1238842.380353933,
+          1099059.5939470788,
+          1092768.4591539148,
+          1091855.9355151737,
+          1091314.42286615,
+          1090959.9801560217,
+          1090717.9677802953,
+          1090237.3948280932,
+          1089989.6207373443,
+          1089681.0092019197,
+          1089611.8346634167,
+          1089340.013619478,
+          1089238.8131111257,
+          1089145.3457618684,
+          1089112.3317850654,
+          1089054.7436305003,
+          1089044.131784195,
+          1089040.0331528229,
+          1089038.991179553,
+          1089038.769692707,
+          1089038.7361097808,
+          1089038.7300965306,
+          1089038.7295474429
+        ],
+        "operators": {
+          "blas": "Accelerate",
+          "derivatives_ms": 41.15174700000001,
+          "forward_ms": 76.32396,
+          "normal_ms": 91.133333,
+          "solve_ms": 5.064417
+        },
+        "parameter_count": 632,
+        "preconditioner_builds": 6,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 0,
+        "requested": "cpu",
+        "spectrum_ms": 25.489791,
+        "symmetry_operations": 2,
+        "through_optimization_ms": 202.70908300000002,
+        "unique_reflections": 8596
+      }
+    },
+    {
+      "index": 0,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 60927.567292,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {}
+    },
+    {
+      "index": 1,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 66247.163042,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {}
+    },
+    {
+      "index": 1,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 843.591417,
+      "objective": 1089038.7295474429,
+      "fractions": [
+        0.5895781316715772,
+        0.4104218683284228
+      ],
+      "su": [
+        8.655749632269275e-05,
+        8.655749632269272e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010216823526584,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 18,
+        "algorithm": "Gauss-Newton preconditioned L-BFGS",
+        "components": 14574,
+        "final_normal_ms": 62.160417,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488564,
+          1238842.380353933,
+          1099059.5939470788,
+          1092768.4591539148,
+          1091855.9355151737,
+          1091314.42286615,
+          1090959.9801560217,
+          1090717.9677802953,
+          1090237.3948280932,
+          1089989.6207373443,
+          1089681.0092019197,
+          1089611.8346634167,
+          1089340.013619478,
+          1089238.8131111257,
+          1089145.3457618684,
+          1089112.3317850654,
+          1089054.7436305003,
+          1089044.131784195,
+          1089040.0331528229,
+          1089038.991179553,
+          1089038.769692707,
+          1089038.7361097808,
+          1089038.7300965306,
+          1089038.7295474429
+        ],
+        "operators": {
+          "blas": "Accelerate",
+          "derivatives_ms": 81.120957,
+          "forward_ms": 176.625292,
+          "normal_ms": 192.79204,
+          "solve_ms": 8.577999
+        },
+        "parameter_count": 632,
+        "preconditioner_builds": 6,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 0,
+        "requested": "cpu",
+        "spectrum_ms": 59.066375,
+        "symmetry_operations": 2,
+        "through_optimization_ms": 406.805458,
+        "unique_reflections": 8596
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 1323.683125,
+      "objective": 1089038.7295474429,
+      "fractions": [
+        0.5895781316715772,
+        0.4104218683284228
+      ],
+      "su": [
+        8.655749632269275e-05,
+        8.655749632269272e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010216823526584,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 18,
+        "algorithm": "Gauss-Newton preconditioned L-BFGS",
+        "components": 14574,
+        "final_normal_ms": 78.001458,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488564,
+          1238842.380353933,
+          1099059.5939470788,
+          1092768.4591539148,
+          1091855.9355151737,
+          1091314.42286615,
+          1090959.9801560217,
+          1090717.9677802953,
+          1090237.3948280932,
+          1089989.6207373443,
+          1089681.0092019197,
+          1089611.8346634167,
+          1089340.013619478,
+          1089238.8131111257,
+          1089145.3457618684,
+          1089112.3317850654,
+          1089054.7436305003,
+          1089044.131784195,
+          1089040.0331528229,
+          1089038.991179553,
+          1089038.769692707,
+          1089038.7361097808,
+          1089038.7300965306,
+          1089038.7295474429
+        ],
+        "operators": {
+          "blas": "Accelerate",
+          "derivatives_ms": 136.92142,
+          "forward_ms": 261.572001,
+          "normal_ms": 483.237833,
+          "solve_ms": 11.162082000000002
+        },
+        "parameter_count": 632,
+        "preconditioner_builds": 6,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 0,
+        "requested": "cpu",
+        "spectrum_ms": 49.582625,
+        "symmetry_operations": 2,
+        "through_optimization_ms": 831.793584,
+        "unique_reflections": 8596
+      }
+    },
+    {
+      "index": 2,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 95979.536459,
+      "objective": 1089038.7311978587,
+      "fractions": [
+        0.5895781159477791,
+        0.41042188405222085
+      ],
+      "su": [
+        8.65574698995914e-05,
+        8.65574698995914e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196913,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {}
+    }
+  ],
+  "summary": {
+    "cpu": {
+      "first_ms": 883.6764999999999,
+      "median_ms": 883.6764999999999,
+      "min_ms": 843.591417,
+      "max_ms": 1323.683125,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    },
+    "ariadnexl": {
+      "first_ms": 60927.567292,
+      "median_ms": 66247.163042,
+      "min_ms": 60927.567292,
+      "max_ms": 95979.536459,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    }
+  }
+}

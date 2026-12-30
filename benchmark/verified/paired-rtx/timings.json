@@ -1,0 +1,1553 @@
+{
+  "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "interface": "MCP stdio",
+  "case": "10.1107/S2414314624000889",
+  "inputs": {
+    "path": "model.cif",
+    "hkl": "overlap.hkl",
+    "hklf": 5,
+    "same_phase": true,
+    "domain_fractions": "0.58962,0.41038",
+    "refine_fractions": true
+  },
+  "samples": [
+    {
+      "index": 0,
+      "backend": "cuda-mixed",
+      "actual": "cuda-mixed",
+      "elapsed_ms": 358.765288,
+      "objective": 1089038.7294016827,
+      "fractions": [
+        0.5895781504305396,
+        0.41042184956946043
+      ],
+      "su": [
+        8.655750202859366e-05,
+        8.655750202859364e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141550352,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 42.33486,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1239986.2078801838,
+          1098908.282482918,
+          1092620.1091182162,
+          1091733.8796063524,
+          1091200.0592545094,
+          1090867.186789916,
+          1090653.8884054497,
+          1090292.5640788248,
+          1089794.4450390134,
+          1089596.5224624507,
+          1089327.0564234266,
+          1089207.8523271817,
+          1089111.7732626505,
+          1089078.7935128794,
+          1089052.8954674453,
+          1089044.3996331203,
+          1089040.2340615466,
+          1089039.1170632371,
+          1089038.8102390682,
+          1089038.7445085188,
+          1089038.7315444788,
+          1089038.729708607,
+          1089038.7294016825
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 50.65113580226898,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 114351044,
+          "device_index": 0,
+          "evaluations": 26,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 25.84636813402176,
+          "iteration_d2h_bytes": 258080,
+          "iteration_h2d_bytes": 131664,
+          "iteration_memcpy_ms": 1.825599992647767,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 76.05350409331731,
+          "plan_reused": false,
+          "preconditioner_product": "FP32",
+          "prefetched_solves": 25,
+          "setup_h2d_bytes": 2270980,
+          "setup_ms": 29.790558,
+          "solve_ms": 11.826175934635103,
+          "solves": 25,
+          "stream_waits": 28
+        },
+        "optimization_ms": 120.204835,
+        "parameter_count": 632,
+        "plan_ms": 14.844083,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 35.299077,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504305396,
+              0.41042184956946043
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 120.203828,
+            "objective": 1089038.7294016825,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 164.843283,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 256.873422,
+        "postcheck_and_export": 71.709051,
+        "prepare": 27.984624
+      }
+    },
+    {
+      "index": 0,
+      "backend": "cuda",
+      "actual": "cuda-fp64",
+      "elapsed_ms": 325.10877,
+      "objective": 1089038.7293763966,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460616
+      ],
+      "su": [
+        8.655750242261891e-05,
+        8.655750242261891e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127107,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.544407999999997,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1238842.3803539928,
+          1099059.5939470772,
+          1092768.4591539134,
+          1091855.9355151786,
+          1091314.4228661503,
+          1090959.9801560172,
+          1090717.9677803046,
+          1090368.7377221908,
+          1089871.264087869,
+          1089692.4269482398,
+          1089431.9377402896,
+          1089278.8709900111,
+          1089160.5918582364,
+          1089115.9972208207,
+          1089078.1513119952,
+          1089053.417178206,
+          1089041.9552461244,
+          1089039.6193923408,
+          1089038.9420585837,
+          1089038.7786996318,
+          1089038.7379271465,
+          1089038.7306999378,
+          1089038.729577003,
+          1089038.7293763966
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 18.26099181175232,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 83630788,
+          "device_index": 0,
+          "evaluations": 27,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 16.83049589395523,
+          "iteration_d2h_bytes": 268200,
+          "iteration_h2d_bytes": 136728,
+          "iteration_memcpy_ms": 1.7934399945661426,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 138.5902079878142,
+          "plan_reused": false,
+          "preconditioner_product": "FP64",
+          "prefetched_solves": 26,
+          "setup_h2d_bytes": 2270980,
+          "setup_ms": 5.767097,
+          "solve_ms": 6.5556479536462575,
+          "solves": 26,
+          "stream_waits": 29
+        },
+        "optimization_ms": 150.400956,
+        "parameter_count": 632,
+        "plan_ms": 13.222389,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda",
+        "selected_start": "input",
+        "spectrum_ms": 32.263099000000004,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460616
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 150.399954,
+            "objective": 1089038.7293763966,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 172.342501,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 245.524575,
+        "postcheck_and_export": 51.228833,
+        "prepare": 26.445936
+      }
+    },
+    {
+      "index": 0,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 619.8995709999999,
+      "objective": 1089038.72940358,
+      "fractions": [
+        0.5895781546391334,
+        0.41042184536086646
+      ],
+      "su": [
+        8.655750213488881e-05,
+        8.655750213488884e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010223196751314,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 60.925405000000005,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1237971.4596829354,
+          1099205.2127561946,
+          1092909.7682089484,
+          1091968.8679490618,
+          1091419.4511150469,
+          1091032.9677612507,
+          1090801.2056229517,
+          1090436.321479163,
+          1089929.1601275278,
+          1089760.4735917926,
+          1089503.0947108367,
+          1089328.393619978,
+          1089196.8244098276,
+          1089143.5967327186,
+          1089093.8342620058,
+          1089064.829929125,
+          1089043.3609025227,
+          1089040.0473132872,
+          1089038.9646532515,
+          1089038.7926284207,
+          1089038.7432332532,
+          1089038.731510573,
+          1089038.7297903113,
+          1089038.72940358
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 96.21459,
+          "forward_ms": 240.44940000000003,
+          "normal_ms": 117.357301,
+          "preconditioner_product": "FP32",
+          "solve_ms": 7.8666329999999975
+        },
+        "optimization_ms": 401.896679,
+        "parameter_count": 632,
+        "plan_ms": 14.862223,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 39.209176,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781546391334,
+              0.41042184536086646
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 401.89584099999996,
+            "objective": 1089038.72940358,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 416.790175,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 533.707912,
+        "postcheck_and_export": 58.780468,
+        "prepare": 25.776252
+      }
+    },
+    {
+      "index": 0,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 702.175073,
+      "objective": 1089038.7293764038,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460615
+      ],
+      "su": [
+        8.655750242261865e-05,
+        8.655750242261865e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127104,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 50.394214,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1238842.3803541495,
+          1099059.5939470485,
+          1092768.4591538834,
+          1091855.9355151483,
+          1091314.4228661137,
+          1090959.9801559993,
+          1090717.967780279,
+          1090368.7377221647,
+          1089871.2640878619,
+          1089692.4269482342,
+          1089431.9377402687,
+          1089278.8709900016,
+          1089160.5918582326,
+          1089115.997220825,
+          1089078.1513119882,
+          1089053.4171781973,
+          1089041.9552461258,
+          1089039.6193923452,
+          1089038.942058588,
+          1089038.7786996248,
+          1089038.7379271458,
+          1089038.7306999348,
+          1089038.729577001,
+          1089038.7293764038
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 87.81603000000001,
+          "forward_ms": 242.55024100000003,
+          "normal_ms": 199.389779,
+          "preconditioner_product": "FP64",
+          "solve_ms": 8.117779999999998
+        },
+        "optimization_ms": 488.41293,
+        "parameter_count": 632,
+        "plan_ms": 14.274171,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 35.137398,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460615
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 488.41172,
+            "objective": 1089038.7293764038,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 504.577629,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 606.769814,
+        "postcheck_and_export": 62.375869,
+        "prepare": 30.995618
+      }
+    },
+    {
+      "index": 0,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 44954.253164999995,
+      "objective": 1089038.7311978545,
+      "fractions": [
+        0.5895781159477793,
+        0.41042188405222074
+      ],
+      "su": [
+        8.655746989959136e-05,
+        8.655746989959136e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196929,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 44859.798326000004,
+        "postcheck_and_export": 63.771522999999995,
+        "prepare": 28.318585
+      }
+    },
+    {
+      "index": 1,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 42701.607985999995,
+      "objective": 1089038.7311978545,
+      "fractions": [
+        0.5895781159477793,
+        0.41042188405222074
+      ],
+      "su": [
+        8.655746989959136e-05,
+        8.655746989959136e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196929,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 42614.448875999995,
+        "postcheck_and_export": 62.10334700000001,
+        "prepare": 22.988796999999998
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 686.354838,
+      "objective": 1089038.7293764038,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460615
+      ],
+      "su": [
+        8.655750242261865e-05,
+        8.655750242261865e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127104,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 47.696113,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1238842.3803541495,
+          1099059.5939470485,
+          1092768.4591538834,
+          1091855.9355151483,
+          1091314.4228661137,
+          1090959.9801559993,
+          1090717.967780279,
+          1090368.7377221647,
+          1089871.2640878619,
+          1089692.4269482342,
+          1089431.9377402687,
+          1089278.8709900016,
+          1089160.5918582326,
+          1089115.997220825,
+          1089078.1513119882,
+          1089053.4171781973,
+          1089041.9552461258,
+          1089039.6193923452,
+          1089038.942058588,
+          1089038.7786996248,
+          1089038.7379271458,
+          1089038.7306999348,
+          1089038.729577001,
+          1089038.7293764038
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 88.554703,
+          "forward_ms": 236.445097,
+          "normal_ms": 197.00877099999997,
+          "preconditioner_product": "FP64",
+          "solve_ms": 8.587108
+        },
+        "optimization_ms": 483.86375599999997,
+        "parameter_count": 632,
+        "plan_ms": 13.854896,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 41.188753,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460615
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 483.862499,
+            "objective": 1089038.7293764038,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 499.913375,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 607.481669,
+        "postcheck_and_export": 55.0576,
+        "prepare": 22.079676
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 622.1861299999999,
+      "objective": 1089038.72940358,
+      "fractions": [
+        0.5895781546391334,
+        0.41042184536086646
+      ],
+      "su": [
+        8.655750213488881e-05,
+        8.655750213488884e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010223196751314,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 72.464878,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1237971.4596829354,
+          1099205.2127561946,
+          1092909.7682089484,
+          1091968.8679490618,
+          1091419.4511150469,
+          1091032.9677612507,
+          1090801.2056229517,
+          1090436.321479163,
+          1089929.1601275278,
+          1089760.4735917926,
+          1089503.0947108367,
+          1089328.393619978,
+          1089196.8244098276,
+          1089143.5967327186,
+          1089093.8342620058,
+          1089064.829929125,
+          1089043.3609025227,
+          1089040.0473132872,
+          1089038.9646532515,
+          1089038.7926284207,
+          1089038.7432332532,
+          1089038.731510573,
+          1089038.7297903113,
+          1089038.72940358
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 92.972744,
+          "forward_ms": 234.62097,
+          "normal_ms": 131.10549399999996,
+          "preconditioner_product": "FP32",
+          "solve_ms": 7.887766
+        },
+        "optimization_ms": 395.049191,
+        "parameter_count": 632,
+        "plan_ms": 14.294604000000001,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 28.230428,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781546391334,
+              0.41042184536086646
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 395.048161,
+            "objective": 1089038.72940358,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 410.44405900000004,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 527.3501510000001,
+        "postcheck_and_export": 59.493842,
+        "prepare": 31.046978
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cuda",
+      "actual": "cuda-fp64",
+      "elapsed_ms": 525.2740769999999,
+      "objective": 1089038.7293763966,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460616
+      ],
+      "su": [
+        8.655750242261891e-05,
+        8.655750242261891e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127107,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.59451,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1238842.3803539928,
+          1099059.5939470772,
+          1092768.4591539134,
+          1091855.9355151786,
+          1091314.4228661503,
+          1090959.9801560172,
+          1090717.9677803046,
+          1090368.7377221908,
+          1089871.264087869,
+          1089692.4269482398,
+          1089431.9377402896,
+          1089278.8709900111,
+          1089160.5918582364,
+          1089115.9972208207,
+          1089078.1513119952,
+          1089053.417178206,
+          1089041.9552461244,
+          1089039.6193923408,
+          1089038.9420585837,
+          1089038.7786996318,
+          1089038.7379271465,
+          1089038.7306999378,
+          1089038.729577003,
+          1089038.7293763966
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 34.658303916454315,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 83630788,
+          "device_index": 0,
+          "evaluations": 27,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 27.187264025211334,
+          "iteration_d2h_bytes": 268200,
+          "iteration_h2d_bytes": 136728,
+          "iteration_memcpy_ms": 1.6375039988197386,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 323.8809589217417,
+          "plan_reused": true,
+          "preconditioner_product": "FP64",
+          "prefetched_solves": 26,
+          "setup_h2d_bytes": 0,
+          "setup_ms": 0.0,
+          "solve_ms": 9.266176096745767,
+          "solves": 26,
+          "stream_waits": 28
+        },
+        "optimization_ms": 358.973141,
+        "parameter_count": 632,
+        "plan_ms": 14.231556,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda",
+        "selected_start": "input",
+        "spectrum_ms": 35.755014,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460616
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 358.972304,
+            "objective": 1089038.7293763966,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 374.540098,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 450.29760400000004,
+        "postcheck_and_export": 46.765634,
+        "prepare": 26.30062
+      }
+    },
+    {
+      "index": 1,
+      "backend": "cuda-mixed",
+      "actual": "cuda-mixed",
+      "elapsed_ms": 249.28034699999998,
+      "objective": 1089038.7294016827,
+      "fractions": [
+        0.5895781504305396,
+        0.41042184956946043
+      ],
+      "su": [
+        8.655750202859366e-05,
+        8.655750202859364e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141550352,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.590646,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1239986.2078801838,
+          1098908.282482918,
+          1092620.1091182162,
+          1091733.8796063524,
+          1091200.0592545094,
+          1090867.186789916,
+          1090653.8884054497,
+          1090292.5640788248,
+          1089794.4450390134,
+          1089596.5224624507,
+          1089327.0564234266,
+          1089207.8523271817,
+          1089111.7732626505,
+          1089078.7935128794,
+          1089052.8954674453,
+          1089044.3996331203,
+          1089040.2340615466,
+          1089039.1170632371,
+          1089038.8102390682,
+          1089038.7445085188,
+          1089038.7315444788,
+          1089038.729708607,
+          1089038.7294016825
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 17.628159821033478,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 114351044,
+          "device_index": 0,
+          "evaluations": 26,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 15.90175986289978,
+          "iteration_d2h_bytes": 258080,
+          "iteration_h2d_bytes": 131664,
+          "iteration_memcpy_ms": 1.3305280064232647,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 44.69657654513139,
+          "plan_reused": false,
+          "preconditioner_product": "FP32",
+          "prefetched_solves": 25,
+          "setup_h2d_bytes": 2270980,
+          "setup_ms": 7.991903999999999,
+          "solve_ms": 6.30579189886339,
+          "solves": 25,
+          "stream_waits": 28
+        },
+        "optimization_ms": 58.517922,
+        "parameter_count": 632,
+        "plan_ms": 15.253833,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 34.218642,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504305396,
+              0.41042184956946043
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 58.516518,
+            "objective": 1089038.7294016825,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 84.82641100000001,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 159.453766,
+        "postcheck_and_export": 61.923684,
+        "prepare": 25.850333
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cuda-mixed",
+      "actual": "cuda-mixed",
+      "elapsed_ms": 253.912569,
+      "objective": 1089038.7294016827,
+      "fractions": [
+        0.5895781504305396,
+        0.41042184956946043
+      ],
+      "su": [
+        8.655750202859366e-05,
+        8.655750202859364e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010225141550352,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 23,
+        "active_sites": 70,
+        "adjoint_evaluations": 21,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.696645,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1239986.2078801838,
+          1098908.282482918,
+          1092620.1091182162,
+          1091733.8796063524,
+          1091200.0592545094,
+          1090867.186789916,
+          1090653.8884054497,
+          1090292.5640788248,
+          1089794.4450390134,
+          1089596.5224624507,
+          1089327.0564234266,
+          1089207.8523271817,
+          1089111.7732626505,
+          1089078.7935128794,
+          1089052.8954674453,
+          1089044.3996331203,
+          1089040.2340615466,
+          1089039.1170632371,
+          1089038.8102390682,
+          1089038.7445085188,
+          1089038.7315444788,
+          1089038.729708607,
+          1089038.7294016825
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 17.619967758655548,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 114351044,
+          "device_index": 0,
+          "evaluations": 26,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 15.902944028377533,
+          "iteration_d2h_bytes": 258080,
+          "iteration_h2d_bytes": 131664,
+          "iteration_memcpy_ms": 1.5761600071564317,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 44.768256598501466,
+          "plan_reused": true,
+          "preconditioner_product": "FP32",
+          "prefetched_solves": 25,
+          "setup_h2d_bytes": 0,
+          "setup_ms": 0.0,
+          "solve_ms": 6.30374403228052,
+          "solves": 25,
+          "stream_waits": 27
+        },
+        "optimization_ms": 58.975934,
+        "parameter_count": 632,
+        "plan_ms": 17.246105,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 33.113085,
+        "starts": [
+          {
+            "evaluations": 25,
+            "final_fractions": [
+              0.5895781504305396,
+              0.41042184956946043
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 58.974461999999995,
+            "objective": 1089038.7294016825,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 76.541692,
+        "total_evaluations": 25,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 152.00782900000002,
+        "postcheck_and_export": 69.28077,
+        "prepare": 29.916409
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cuda",
+      "actual": "cuda-fp64",
+      "elapsed_ms": 336.40822,
+      "objective": 1089038.7293763966,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460616
+      ],
+      "su": [
+        8.655750242261891e-05,
+        8.655750242261891e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127107,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 26.53517,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488603,
+          1238842.3803539928,
+          1099059.5939470772,
+          1092768.4591539134,
+          1091855.9355151786,
+          1091314.4228661503,
+          1090959.9801560172,
+          1090717.9677803046,
+          1090368.7377221908,
+          1089871.264087869,
+          1089692.4269482398,
+          1089431.9377402896,
+          1089278.8709900111,
+          1089160.5918582364,
+          1089115.9972208207,
+          1089078.1513119952,
+          1089053.417178206,
+          1089041.9552461244,
+          1089039.6193923408,
+          1089038.9420585837,
+          1089038.7786996318,
+          1089038.7379271465,
+          1089038.7306999378,
+          1089038.729577003,
+          1089038.7293763966
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "cuBLAS + cuSOLVER",
+          "compute_capability": "8.6",
+          "derivatives_ms": 18.242559731006622,
+          "device": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+          "device_buffer_bytes": 83630788,
+          "device_index": 0,
+          "evaluations": 27,
+          "extra_solves": 0,
+          "final_matrix_d2h_bytes": 1600224,
+          "forward_ms": 16.845408022403717,
+          "iteration_d2h_bytes": 268200,
+          "iteration_h2d_bytes": 136728,
+          "iteration_memcpy_ms": 1.859136002138257,
+          "jacobian_transfer_bytes": 0,
+          "normal_ms": 138.58713524916675,
+          "plan_reused": false,
+          "preconditioner_product": "FP64",
+          "prefetched_solves": 26,
+          "setup_h2d_bytes": 2270980,
+          "setup_ms": 6.212167,
+          "solve_ms": 6.553600065060891,
+          "solves": 26,
+          "stream_waits": 29
+        },
+        "optimization_ms": 150.83463,
+        "parameter_count": 632,
+        "plan_ms": 14.637893,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cuda",
+        "selected_start": "input",
+        "spectrum_ms": 40.311277,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460616
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488603,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 150.833723,
+            "objective": 1089038.7293763966,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 175.165165,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 256.928434,
+        "postcheck_and_export": 47.981426,
+        "prepare": 29.143576
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cpu-mixed",
+      "actual": "rust-cpu-mixed",
+      "elapsed_ms": 596.819118,
+      "objective": 1089038.72940358,
+      "fractions": [
+        0.5895781546391334,
+        0.41042184536086646
+      ],
+      "su": [
+        8.655750213488881e-05,
+        8.655750213488884e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010223196751314,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 75.760114,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1237971.4596829354,
+          1099205.2127561946,
+          1092909.7682089484,
+          1091968.8679490618,
+          1091419.4511150469,
+          1091032.9677612507,
+          1090801.2056229517,
+          1090436.321479163,
+          1089929.1601275278,
+          1089760.4735917926,
+          1089503.0947108367,
+          1089328.393619978,
+          1089196.8244098276,
+          1089143.5967327186,
+          1089093.8342620058,
+          1089064.829929125,
+          1089043.3609025227,
+          1089040.0473132872,
+          1089038.9646532515,
+          1089038.7926284207,
+          1089038.7432332532,
+          1089038.731510573,
+          1089038.7297903113,
+          1089038.72940358
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 90.350357,
+          "forward_ms": 231.534703,
+          "normal_ms": 121.68848600000001,
+          "preconditioner_product": "FP32",
+          "solve_ms": 8.158384
+        },
+        "optimization_ms": 376.926052,
+        "parameter_count": 632,
+        "plan_ms": 15.309556,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu-mixed",
+        "selected_start": "input",
+        "spectrum_ms": 34.463658,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781546391334,
+              0.41042184536086646
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 376.92515399999996,
+            "objective": 1089038.72940358,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 393.449006,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 517.58618,
+        "postcheck_and_export": 48.367291,
+        "prepare": 28.817759
+      }
+    },
+    {
+      "index": 2,
+      "backend": "cpu",
+      "actual": "rust-cpu",
+      "elapsed_ms": 687.4992129999999,
+      "objective": 1089038.7293764038,
+      "fractions": [
+        0.5895781514539384,
+        0.4104218485460615
+      ],
+      "su": [
+        8.655750242261865e-05,
+        8.655750242261865e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010224202127104,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {
+        "accepted_steps": 24,
+        "active_sites": 70,
+        "adjoint_evaluations": 22,
+        "algorithm": "L-BFGS with adaptive Gauss-Newton preconditioning",
+        "components": 14574,
+        "final_normal_ms": 50.802342,
+        "fixed_sites": 36,
+        "groups": 11492,
+        "objective_history": [
+          10953542.370488558,
+          1238842.3803541495,
+          1099059.5939470485,
+          1092768.4591538834,
+          1091855.9355151483,
+          1091314.4228661137,
+          1090959.9801559993,
+          1090717.967780279,
+          1090368.7377221647,
+          1089871.2640878619,
+          1089692.4269482342,
+          1089431.9377402687,
+          1089278.8709900016,
+          1089160.5918582326,
+          1089115.997220825,
+          1089078.1513119882,
+          1089053.4171781973,
+          1089041.9552461258,
+          1089039.6193923452,
+          1089038.942058588,
+          1089038.7786996248,
+          1089038.7379271458,
+          1089038.7306999348,
+          1089038.729577001,
+          1089038.7293764038
+        ],
+        "operators": {
+          "arithmetic": "FP64",
+          "blas": "OpenBLAS",
+          "derivatives_ms": 93.40882399999998,
+          "forward_ms": 238.65150400000005,
+          "normal_ms": 205.281253,
+          "preconditioner_product": "FP64",
+          "solve_ms": 8.101174000000002
+        },
+        "optimization_ms": 495.568371,
+        "parameter_count": 632,
+        "plan_ms": 14.803583999999999,
+        "preconditioner_builds": 4,
+        "rank_method": "symmetric_eigen",
+        "rejected_steps": 1,
+        "requested": "cpu",
+        "selected_start": "input",
+        "spectrum_ms": 32.959434,
+        "starts": [
+          {
+            "evaluations": 26,
+            "final_fractions": [
+              0.5895781514539384,
+              0.4104218485460615
+            ],
+            "fractions": [
+              0.58962,
+              0.41038
+            ],
+            "initial_objective": 10953542.370488558,
+            "label": "input",
+            "message": "Relative objective improvement below ftol",
+            "ms": 495.567414,
+            "objective": 1089038.7293764038,
+            "scale": 30.516179884310823,
+            "success": true
+          }
+        ],
+        "strategy": "direct",
+        "symmetry_operations": 2,
+        "through_optimization_ms": 510.40163900000005,
+        "total_evaluations": 26,
+        "total_preconditioner_builds": 4,
+        "unique_reflections": 8596
+      },
+      "job_timing_ms": {
+        "fit_and_projection": 610.823036,
+        "postcheck_and_export": 49.604285,
+        "prepare": 25.482301
+      }
+    },
+    {
+      "index": 2,
+      "backend": "ariadnexl",
+      "actual": "cpp",
+      "elapsed_ms": 42823.445559,
+      "objective": 1089038.7311978545,
+      "fractions": [
+        0.5895781159477793,
+        0.41042188405222074
+      ],
+      "su": [
+        8.655746989959136e-05,
+        8.655746989959136e-05
+      ],
+      "rank": 632,
+      "R1_gt": 0.08010210929196929,
+      "alerts": {
+        "A": 0,
+        "B": 69,
+        "C": 6,
+        "G": 6
+      },
+      "performance": {},
+      "job_timing_ms": {
+        "fit_and_projection": 42733.368035,
+        "postcheck_and_export": 62.274891,
+        "prepare": 25.802419
+      }
+    }
+  ],
+  "summary": {
+    "cuda-mixed": {
+      "first_ms": 358.765288,
+      "median_ms": 253.912569,
+      "min_ms": 249.28034699999998,
+      "max_ms": 358.765288,
+      "reused_plan_runs": 1,
+      "reused_plan_median_ms": 253.912569
+    },
+    "cuda": {
+      "first_ms": 325.10877,
+      "median_ms": 336.40822,
+      "min_ms": 325.10877,
+      "max_ms": 525.2740769999999,
+      "reused_plan_runs": 1,
+      "reused_plan_median_ms": 525.2740769999999
+    },
+    "cpu-mixed": {
+      "first_ms": 619.8995709999999,
+      "median_ms": 619.8995709999999,
+      "min_ms": 596.819118,
+      "max_ms": 622.1861299999999,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    },
+    "cpu": {
+      "first_ms": 702.175073,
+      "median_ms": 687.4992129999999,
+      "min_ms": 686.354838,
+      "max_ms": 702.175073,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    },
+    "ariadnexl": {
+      "first_ms": 44954.253164999995,
+      "median_ms": 42823.445559,
+      "min_ms": 42701.607985999995,
+      "max_ms": 44954.253164999995,
+      "reused_plan_runs": 0,
+      "reused_plan_median_ms": null
+    }
+  },
+  "startup_ms": 1786.907882,
+  "prewarm_cuda": true
+}

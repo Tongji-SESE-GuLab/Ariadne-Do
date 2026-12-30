@@ -1,0 +1,7 @@
+/.work/
+/target/
+/dist/
+/benchmark/inputs/
+**/__pycache__/
+*.pyc
+.DS_Store

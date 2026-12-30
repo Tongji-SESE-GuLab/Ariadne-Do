@@ -1,0 +1,69 @@
+{
+    "tool": "checkcif-cli",
+    "version": "0.2.2",
+    "reports": [
+        {
+            "file": "examples/NaCl.cif",
+            "block": "rocksalt",
+            "error": false,
+            "info": {
+                "cell_contents": "Cl4 Na4 ",
+                "contacts": "completed",
+                "mode": "model",
+                "space_group": "F m -3 m"
+            },
+            "metrics": {
+                "formula_Mr": 58.44277,
+                "model_density_g_cm3": 2.16372752048,
+                "model_electrons": 112,
+                "operators": 192,
+                "sites_asu": 2,
+                "sites_cell": 8,
+                "volume_A3": 179.406144
+            },
+            "findings": []
+        },
+        {
+            "file": "examples/broken.cif",
+            "block": "deliberate_errors",
+            "error": false,
+            "info": {
+                "cell_contents": "C1 O1 ",
+                "contacts": "completed",
+                "mode": "model",
+                "space_group": "P 1"
+            },
+            "metrics": {
+                "formula_Mr": 40.0208,
+                "model_density_g_cm3": 0.0465118653254,
+                "model_electrons": 14,
+                "operators": 1,
+                "sites_asu": 2,
+                "sites_cell": 2,
+                "volume_A3": 1000
+            },
+            "findings": [
+                {
+                    "level": "A",
+                    "id": "ADP.NPD",
+                    "message": "C1 minimum principal U = -0.010000 A^2"
+                },
+                {
+                    "level": "A",
+                    "id": "GEO.SHORT",
+                    "message": "C1 -- O1 = 0.3000 A; x,y,z (wrapped), shift [1,0,0]"
+                },
+                {
+                    "level": "B",
+                    "id": "CELL.VOLUME",
+                    "message": "Reported 860.0000 vs calculated 1000.0000 A^3"
+                },
+                {
+                    "level": "B",
+                    "id": "CHEM.SUM",
+                    "message": "Model per Z / formula: C 1.000/2.000 (check disorder, H, masks and guests)"
+                }
+            ]
+        }
+    ]
+}

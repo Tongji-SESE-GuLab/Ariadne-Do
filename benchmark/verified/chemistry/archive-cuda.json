@@ -1,0 +1,1378 @@
+{
+  "method": "Published starting coordinates, raw embedded HKL, active numerical controls and reported WGHT, no archive FCF in optimization",
+  "statistics": {
+    "total": 24,
+    "completed": 24,
+    "converged": 24,
+    "full_rank": 24,
+    "matched_work": 24,
+    "matching_free_parameters": 18,
+    "matching_with_origin": 24,
+    "traced_rows": 838,
+    "R1_gt": {
+      "median_abs": 3.831703621629684e-05,
+      "max_abs": 0.0003947779396627285,
+      "n": 24
+    },
+    "R1_all": {
+      "median_abs": 3.6024605491232625e-05,
+      "max_abs": 0.0006486117230245086,
+      "n": 24
+    },
+    "wR2": {
+      "median_abs": 3.3019699968876715e-05,
+      "max_abs": 0.00035932821828418837,
+      "n": 24
+    },
+    "S": {
+      "median_abs": 0.00046847898685420386,
+      "max_abs": 0.004778661977508314,
+      "n": 24
+    }
+  },
+  "records": [
+    {
+      "case": "PMC13238969",
+      "reference": {
+        "parameters": 300.0,
+        "reflections": 4127.0,
+        "R1_gt": 0.0395,
+        "R1_all": 0.0491,
+        "wR2": 0.1146,
+        "S": 1.064,
+        "extinction": null
+      },
+      "elapsed_s": 0.57195,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 300,
+      "fit": {
+        "parameters": 300,
+        "reflections": 4127,
+        "R1_gt": 0.039797885932001224,
+        "R1_all": 0.049377320075107645,
+        "wR2": 0.11456292698183863,
+        "S": 1.0635659860077185,
+        "extinction": null
+      },
+      "input_rows": 7885,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 109,
+      "threshold_replaced": 1,
+      "solvent": null,
+      "review": [
+        "review_A_B_alerts",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 0.00029788593200122393,
+        "R1_all": 0.00027732007510764684,
+        "wR2": -3.707301816135988e-05,
+        "S": -0.0004340139922816011
+      },
+      "parameter_count_with_origin": 300,
+      "validation": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 12
+    },
+    {
+      "case": "PMC13238970",
+      "reference": {
+        "parameters": 238.0,
+        "reflections": 3409.0,
+        "R1_gt": 0.04,
+        "R1_all": 0.0797,
+        "wR2": 0.0964,
+        "S": 1.023,
+        "extinction": 0.03
+      },
+      "elapsed_s": 0.39052,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 1,
+      "rank": 237,
+      "fit": {
+        "parameters": 237,
+        "reflections": 3409,
+        "R1_gt": 0.04015566823862717,
+        "R1_all": 0.0803486117230245,
+        "wR2": 0.09642266918633036,
+        "S": 1.022497056018573,
+        "extinction": 0.029707639180018282
+      },
+      "input_rows": 25124,
+      "systematic_or_unusable": 1882,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 71,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": -1.0,
+        "reflections": 0.0,
+        "R1_gt": 0.00015566823862717127,
+        "R1_all": 0.0006486117230245086,
+        "wR2": 2.266918633035686e-05,
+        "S": -0.0005029439814268066,
+        "extinction": -0.0002923608199817164
+      },
+      "parameter_count_with_origin": 238,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 58
+    },
+    {
+      "case": "PMC13238972",
+      "reference": {
+        "parameters": 268.0,
+        "reflections": 3511.0,
+        "R1_gt": 0.0246,
+        "R1_all": 0.029,
+        "wR2": 0.0655,
+        "S": 1.069,
+        "extinction": null
+      },
+      "elapsed_s": 0.4348,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 268,
+      "fit": {
+        "parameters": 268,
+        "reflections": 3511,
+        "R1_gt": 0.02460091548572298,
+        "R1_all": 0.029003106020856737,
+        "wR2": 0.06555280484513253,
+        "S": 1.0692801183706369,
+        "extinction": null
+      },
+      "input_rows": 14081,
+      "systematic_or_unusable": 658,
+      "unmatched_omit": [
+        [
+          -7,
+          0,
+          7
+        ]
+      ],
+      "excluded": 367,
+      "threshold_replaced": 9,
+      "solvent": null,
+      "review": [
+        "unmatched_omit_indices",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 9.154857229798363e-07,
+        "R1_all": 3.106020856735725e-06,
+        "wR2": 5.280484513252304e-05,
+        "S": 0.0002801183706369059
+      },
+      "parameter_count_with_origin": 268,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 18
+    },
+    {
+      "case": "PMC13238981",
+      "reference": {
+        "parameters": 732.0,
+        "reflections": 10229.0,
+        "R1_gt": 0.0607,
+        "R1_all": 0.0934,
+        "wR2": 0.1252,
+        "S": 1.013,
+        "extinction": null
+      },
+      "elapsed_s": 3.96669,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 2,
+      "rank": 730,
+      "fit": {
+        "parameters": 730,
+        "reflections": 10229,
+        "R1_gt": 0.0608427355866631,
+        "R1_all": 0.09363002483176722,
+        "wR2": 0.1255593282182842,
+        "S": 1.0161098761300598,
+        "extinction": null
+      },
+      "input_rows": 46411,
+      "systematic_or_unusable": 653,
+      "unmatched_omit": [],
+      "excluded": 2,
+      "threshold_replaced": 107,
+      "solvent": null,
+      "review": [
+        "restraint_above_3su"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": -2.0,
+        "reflections": 0.0,
+        "R1_gt": 0.00014273558666310499,
+        "R1_all": 0.00023002483176721988,
+        "wR2": 0.00035932821828418837,
+        "S": 0.003109876130059863
+      },
+      "parameter_count_with_origin": 732,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 13
+    },
+    {
+      "case": "PMC13238986",
+      "reference": {
+        "parameters": 145.0,
+        "reflections": 1970.0,
+        "R1_gt": 0.0381,
+        "R1_all": 0.0426,
+        "wR2": 0.1092,
+        "S": 1.048,
+        "extinction": null
+      },
+      "elapsed_s": 0.34703,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 145,
+      "fit": {
+        "parameters": 145,
+        "reflections": 1970,
+        "R1_gt": 0.03802429245002452,
+        "R1_all": 0.042611281406339324,
+        "wR2": 0.1092505496945226,
+        "S": 1.048520652424163,
+        "extinction": null
+      },
+      "input_rows": 6947,
+      "systematic_or_unusable": 186,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 8,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -7.570754997548307e-05,
+        "R1_all": 1.1281406339325173e-05,
+        "wR2": 5.054969452258917e-05,
+        "S": 0.0005206524241629928
+      },
+      "parameter_count_with_origin": 145,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 33
+    },
+    {
+      "case": "PMC13238988",
+      "reference": {
+        "parameters": 434.0,
+        "reflections": 5627.0,
+        "R1_gt": 0.036,
+        "R1_all": 0.0738,
+        "wR2": 0.0739,
+        "S": 0.967,
+        "extinction": null
+      },
+      "elapsed_s": 1.02746,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 434,
+      "fit": {
+        "parameters": 434,
+        "reflections": 5627,
+        "R1_gt": 0.03597431647741677,
+        "R1_all": 0.07378406556512401,
+        "wR2": 0.07389030548627923,
+        "S": 0.9671431355465474,
+        "extinction": null
+      },
+      "input_rows": 17004,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 59,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -2.568352258322526e-05,
+        "R1_all": -1.5934434875991554e-05,
+        "wR2": -9.694513720764908e-06,
+        "S": 0.00014313554654743488
+      },
+      "parameter_count_with_origin": 434,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 26,
+        "G": 5
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 19
+    },
+    {
+      "case": "PMC13238989",
+      "reference": {
+        "parameters": 296.0,
+        "reflections": 4757.0,
+        "R1_gt": 0.0507,
+        "R1_all": 0.0619,
+        "wR2": 0.1346,
+        "S": 1.061,
+        "extinction": null
+      },
+      "elapsed_s": 0.53963,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 296,
+      "fit": {
+        "parameters": 296,
+        "reflections": 4757,
+        "R1_gt": 0.05072799484014134,
+        "R1_all": 0.061931157618064225,
+        "wR2": 0.1346010494240513,
+        "S": 1.061167314686182,
+        "extinction": null
+      },
+      "input_rows": 17748,
+      "systematic_or_unusable": 925,
+      "unmatched_omit": [],
+      "excluded": 1,
+      "threshold_replaced": 20,
+      "solvent": null,
+      "review": [
+        "review_shelx_translation",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [
+        {
+          "atom": "H3",
+          "line": 18480,
+          "reason": "negative U multiplier tied to a non-bonded preceding site as recorded",
+          "u_parent": "C17"
+        }
+      ],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 2.799484014133491e-05,
+        "R1_all": 3.1157618064228676e-05,
+        "wR2": 1.0494240512970432e-06,
+        "S": 0.0001673146861820296
+      },
+      "parameter_count_with_origin": 296,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "G": 5
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 20
+    },
+    {
+      "case": "PMC13238990",
+      "reference": {
+        "parameters": 344.0,
+        "reflections": 6775.0,
+        "R1_gt": 0.0584,
+        "R1_all": 0.1307,
+        "wR2": 0.155,
+        "S": 0.947,
+        "extinction": 0.0054
+      },
+      "elapsed_s": 0.67169,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 344,
+      "fit": {
+        "parameters": 344,
+        "reflections": 6775,
+        "R1_gt": 0.05800522206033727,
+        "R1_all": 0.13059176188686486,
+        "wR2": 0.15481776692893368,
+        "S": 0.9461443571688528,
+        "extinction": 0.004680547326086325
+      },
+      "input_rows": 21455,
+      "systematic_or_unusable": 36,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 42,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -0.0003947779396627285,
+        "R1_all": -0.00010823811313515064,
+        "wR2": -0.00018223307106632336,
+        "S": -0.0008556428311471409,
+        "extinction": -0.0007194526739136755
+      },
+      "parameter_count_with_origin": 344,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 42
+    },
+    {
+      "case": "PMC13238991",
+      "reference": {
+        "parameters": 292.0,
+        "reflections": 4326.0,
+        "R1_gt": 0.0526,
+        "R1_all": 0.102,
+        "wR2": 0.1408,
+        "S": 1.022,
+        "extinction": null
+      },
+      "elapsed_s": 0.47701,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 292,
+      "fit": {
+        "parameters": 292,
+        "reflections": 4326,
+        "R1_gt": 0.05254609774180443,
+        "R1_all": 0.10196534632752638,
+        "wR2": 0.14071723239512313,
+        "S": 1.021641282942819,
+        "extinction": null
+      },
+      "input_rows": 16876,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 21,
+      "threshold_replaced": 22,
+      "solvent": null,
+      "review": [
+        "restraint_above_3su"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -5.3902258195570596e-05,
+        "R1_all": -3.465367247361406e-05,
+        "wR2": -8.276760487688217e-05,
+        "S": -0.00035871705718104607
+      },
+      "parameter_count_with_origin": 292,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 9,
+        "G": 11
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 16
+    },
+    {
+      "case": "PMC13238994",
+      "reference": {
+        "parameters": 135.0,
+        "reflections": 2324.0,
+        "R1_gt": 0.0263,
+        "R1_all": 0.0268,
+        "wR2": 0.0757,
+        "S": 1.106,
+        "extinction": null
+      },
+      "elapsed_s": 0.34758,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 135,
+      "fit": {
+        "parameters": 135,
+        "reflections": 2324,
+        "R1_gt": 0.026244710425464102,
+        "R1_all": 0.026759839280487308,
+        "wR2": 0.07568847515362111,
+        "S": 1.1055805210140874,
+        "extinction": null
+      },
+      "input_rows": 28203,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 0,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -5.5289574535898056e-05,
+        "R1_all": -4.016071951269337e-05,
+        "wR2": -1.1524846378896392e-05,
+        "S": -0.000419478985912658
+      },
+      "parameter_count_with_origin": 135,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "G": 1
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 70
+    },
+    {
+      "case": "PMC13239000",
+      "reference": {
+        "parameters": 707.0,
+        "reflections": 9915.0,
+        "R1_gt": 0.0607,
+        "R1_all": 0.1067,
+        "wR2": 0.1812,
+        "S": 1.014,
+        "extinction": null
+      },
+      "elapsed_s": 1.33212,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 707,
+      "fit": {
+        "parameters": 707,
+        "reflections": 9915,
+        "R1_gt": 0.06069706136556124,
+        "R1_all": 0.10668064207073917,
+        "wR2": 0.18121740044491375,
+        "S": 1.0133769219143378,
+        "extinction": null
+      },
+      "input_rows": 34405,
+      "systematic_or_unusable": 720,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 222,
+      "solvent": {
+        "U_A2": 0.0,
+        "free_parameters": 0,
+        "friedel_symmetry": true,
+        "initial_U_A2": 0.0,
+        "initial_scale": 1.0,
+        "matched": 9915,
+        "missing_examples": [],
+        "missing_work": 0,
+        "model": "Fmodel + k exp(-2 pi^2 U |q|^2) (A + iB), before summing domain intensities",
+        "scale": 1.0,
+        "standard_uncertainties": [],
+        "table_orbits": 10398,
+        "unique_hkl": 9915
+      },
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -2.9386344387594132e-06,
+        "R1_all": -1.9357929260832574e-05,
+        "wR2": 1.7400444913745483e-05,
+        "S": -0.0006230780856621987
+      },
+      "parameter_count_with_origin": 707,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 19,
+        "G": 3
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 13
+    },
+    {
+      "case": "PMC13239005",
+      "reference": {
+        "parameters": 177.0,
+        "reflections": 3238.0,
+        "R1_gt": 0.0462,
+        "R1_all": 0.0519,
+        "wR2": 0.1236,
+        "S": 1.036,
+        "extinction": null
+      },
+      "elapsed_s": 0.39214,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 177,
+      "fit": {
+        "parameters": 177,
+        "reflections": 3238,
+        "R1_gt": 0.046102508885359696,
+        "R1_all": 0.051789893561178954,
+        "wR2": 0.12361231530506792,
+        "S": 1.0351220084479977,
+        "extinction": null
+      },
+      "input_rows": 20462,
+      "systematic_or_unusable": 1476,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 20,
+      "solvent": null,
+      "review": [
+        "review_shelx_translation",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [
+        {
+          "atom": "H1",
+          "line": 21080,
+          "reason": "negative U multiplier tied to a non-bonded preceding site as recorded",
+          "u_parent": "O2"
+        }
+      ],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -9.749111464030236e-05,
+        "R1_all": -0.00011010643882104765,
+        "wR2": 1.2315305067914228e-05,
+        "S": -0.0008779915520022996
+      },
+      "parameter_count_with_origin": 177,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "G": 3
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 25
+    },
+    {
+      "case": "PMC13239006",
+      "reference": {
+        "parameters": 22.0,
+        "reflections": 234.0,
+        "R1_gt": 0.0235,
+        "R1_all": 0.0241,
+        "wR2": 0.0653,
+        "S": 1.204,
+        "extinction": null
+      },
+      "elapsed_s": 0.27583,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 1,
+      "rank": 21,
+      "fit": {
+        "parameters": 21,
+        "reflections": 234,
+        "R1_gt": 0.023485960197771057,
+        "R1_all": 0.024102330699265494,
+        "wR2": 0.0652524152914514,
+        "S": 1.1992213380224916,
+        "extinction": null
+      },
+      "input_rows": 7834,
+      "systematic_or_unusable": 499,
+      "unmatched_omit": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0
+        ]
+      ],
+      "excluded": 0,
+      "threshold_replaced": 0,
+      "solvent": null,
+      "review": [
+        "unmatched_omit_indices",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": -1.0,
+        "reflections": 0.0,
+        "R1_gt": -1.403980222894341e-05,
+        "R1_all": 2.330699265494507e-06,
+        "wR2": -4.758470854859809e-05,
+        "S": -0.004778661977508314
+      },
+      "parameter_count_with_origin": 22,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 156
+    },
+    {
+      "case": "PMC13239009",
+      "reference": {
+        "parameters": 184.0,
+        "reflections": 3861.0,
+        "R1_gt": 0.0281,
+        "R1_all": 0.0328,
+        "wR2": 0.0597,
+        "S": 1.043,
+        "extinction": 0.0066
+      },
+      "elapsed_s": 0.34623,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 184,
+      "fit": {
+        "parameters": 184,
+        "reflections": 3861,
+        "R1_gt": 0.028118326288478886,
+        "R1_all": 0.03286314824145766,
+        "wR2": 0.059639210779578004,
+        "S": 1.0426617156379823,
+        "extinction": 0.006819468215781755
+      },
+      "input_rows": 16868,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 1,
+      "threshold_replaced": 27,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 1.8326288478885677e-05,
+        "R1_all": 6.31482414576584e-05,
+        "wR2": -6.078922042199869e-05,
+        "S": -0.0003382843620176601,
+        "extinction": 0.00021946821578175488
+      },
+      "parameter_count_with_origin": 184,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 20,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 66
+    },
+    {
+      "case": "PMC13239011",
+      "reference": {
+        "parameters": 236.0,
+        "reflections": 4941.0,
+        "R1_gt": 0.0371,
+        "R1_all": 0.039,
+        "wR2": 0.0933,
+        "S": 1.064,
+        "extinction": null
+      },
+      "elapsed_s": 0.68784,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 1,
+      "rank": 235,
+      "fit": {
+        "parameters": 235,
+        "reflections": 4941,
+        "R1_gt": 0.03713137984708797,
+        "R1_all": 0.03897553715727473,
+        "wR2": 0.09334262527988854,
+        "S": 1.0648393057469887,
+        "extinction": null
+      },
+      "input_rows": 35634,
+      "systematic_or_unusable": 803,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 0,
+      "solvent": null,
+      "review": [
+        "restraint_above_3su",
+        "review_A_B_alerts",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": -1.0,
+        "reflections": 0.0,
+        "R1_gt": 3.137984708796726e-05,
+        "R1_all": -2.4462842725267442e-05,
+        "wR2": 4.262527988854736e-05,
+        "S": 0.00083930574698865
+      },
+      "parameter_count_with_origin": 236,
+      "validation": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 63
+    },
+    {
+      "case": "PMC13239012",
+      "reference": {
+        "parameters": 220.0,
+        "reflections": 5546.0,
+        "R1_gt": 0.0539,
+        "R1_all": 0.0751,
+        "wR2": 0.1362,
+        "S": 1.031,
+        "extinction": null
+      },
+      "elapsed_s": 0.41652,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 220,
+      "fit": {
+        "parameters": 220,
+        "reflections": 5546,
+        "R1_gt": 0.05383009014694501,
+        "R1_all": 0.07503679532853438,
+        "wR2": 0.13623529276895205,
+        "S": 1.0307902083889737,
+        "extinction": null
+      },
+      "input_rows": 13680,
+      "systematic_or_unusable": 0,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 83,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -6.990985305499464e-05,
+        "R1_all": -6.320467146561648e-05,
+        "wR2": 3.5292768952061015e-05,
+        "S": -0.00020979161102618882
+      },
+      "parameter_count_with_origin": 220,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 28
+    },
+    {
+      "case": "PMC13239015",
+      "reference": {
+        "parameters": 234.0,
+        "reflections": 3208.0,
+        "R1_gt": 0.0531,
+        "R1_all": 0.0556,
+        "wR2": 0.153,
+        "S": 1.09,
+        "extinction": 0.0072
+      },
+      "elapsed_s": 0.4621,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 234,
+      "fit": {
+        "parameters": 234,
+        "reflections": 3208,
+        "R1_gt": 0.053066307778438924,
+        "R1_all": 0.05561805503853793,
+        "wR2": 0.15280865731833865,
+        "S": 1.088629768645692,
+        "extinction": 0.007281610342320403
+      },
+      "input_rows": 26582,
+      "systematic_or_unusable": 2022,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 10,
+      "solvent": null,
+      "review": [
+        "restraint_above_3su",
+        "review_shelx_translation",
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [
+        {
+          "atom": "H3A",
+          "line": 27243,
+          "reason": "negative U multiplier tied to a non-bonded preceding site as recorded",
+          "u_parent": "O3"
+        },
+        {
+          "atom": "H3B",
+          "line": 27244,
+          "reason": "negative U multiplier tied to a non-bonded preceding site as recorded",
+          "u_parent": "O3"
+        }
+      ],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -3.3692221561076874e-05,
+        "R1_all": 1.805503853793272e-05,
+        "wR2": -0.0001913426816613495,
+        "S": -0.001370231354308027,
+        "extinction": 8.161034232040312e-05
+      },
+      "parameter_count_with_origin": 234,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "G": 3
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 42
+    },
+    {
+      "case": "PMC13239017",
+      "reference": {
+        "parameters": 70.0,
+        "reflections": 1012.0,
+        "R1_gt": 0.0561,
+        "R1_all": 0.0585,
+        "wR2": 0.1752,
+        "S": 1.145,
+        "extinction": null
+      },
+      "elapsed_s": 0.27611,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 70,
+      "fit": {
+        "parameters": 70,
+        "reflections": 1012,
+        "R1_gt": 0.056097743752516666,
+        "R1_all": 0.05853166115770333,
+        "wR2": 0.1752105930684117,
+        "S": 1.144448959872796,
+        "extinction": null
+      },
+      "input_rows": 3961,
+      "systematic_or_unusable": 351,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 0,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": -2.2562474833315305e-06,
+        "R1_all": 3.1661157703324894e-05,
+        "wR2": 1.059306841169616e-05,
+        "S": -0.0005510401272039722
+      },
+      "parameter_count_with_origin": 70,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 18
+    },
+    {
+      "case": "PMC13239019",
+      "reference": {
+        "parameters": 320.0,
+        "reflections": 4678.0,
+        "R1_gt": 0.0441,
+        "R1_all": 0.0538,
+        "wR2": 0.1225,
+        "S": 1.016,
+        "extinction": 0.0052
+      },
+      "elapsed_s": 0.46907,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 1,
+      "rank": 319,
+      "fit": {
+        "parameters": 319,
+        "reflections": 4678,
+        "R1_gt": 0.04411178461132358,
+        "R1_all": 0.05386531808728472,
+        "wR2": 0.12249890418092856,
+        "S": 1.0160378090197328,
+        "extinction": 0.0051843027442843425
+      },
+      "input_rows": 16811,
+      "systematic_or_unusable": 8,
+      "unmatched_omit": [],
+      "excluded": 3,
+      "threshold_replaced": 5,
+      "solvent": {
+        "U_A2": 0.0,
+        "free_parameters": 0,
+        "friedel_symmetry": true,
+        "initial_U_A2": 0.0,
+        "initial_scale": 1.0,
+        "matched": 4678,
+        "missing_examples": [],
+        "missing_work": 0,
+        "model": "Fmodel + k exp(-2 pi^2 U |q|^2) (A + iB), before summing domain intensities",
+        "scale": 1.0,
+        "standard_uncertainties": [],
+        "table_orbits": 2705,
+        "unique_hkl": 4681
+      },
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": -1.0,
+        "reflections": 0.0,
+        "R1_gt": 1.1784611323582828e-05,
+        "R1_all": 6.531808728472283e-05,
+        "wR2": -1.0958190714421834e-06,
+        "S": 3.7809019732826243e-05,
+        "extinction": -1.5697255715657263e-05
+      },
+      "parameter_count_with_origin": 320,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 18
+    },
+    {
+      "case": "PMC13239020",
+      "reference": {
+        "parameters": 253.0,
+        "reflections": 3552.0,
+        "R1_gt": 0.0512,
+        "R1_all": 0.0696,
+        "wR2": 0.1447,
+        "S": 1.064,
+        "extinction": null
+      },
+      "elapsed_s": 0.46035,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 253,
+      "fit": {
+        "parameters": 253,
+        "reflections": 3552,
+        "R1_gt": 0.05124294185087152,
+        "R1_all": 0.06962532129995694,
+        "wR2": 0.14467280447262598,
+        "S": 1.0634120381852625,
+        "extinction": null
+      },
+      "input_rows": 19597,
+      "systematic_or_unusable": 994,
+      "unmatched_omit": [],
+      "excluded": 2328,
+      "threshold_replaced": 6,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 4.294185087151681e-05,
+        "R1_all": 2.532129995694299e-05,
+        "wR2": -2.7195527374013206e-05,
+        "S": -0.0005879618147375254
+      },
+      "parameter_count_with_origin": 253,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "G": 3
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 15
+    },
+    {
+      "case": "PMC13239021",
+      "reference": {
+        "parameters": 135.0,
+        "reflections": 2304.0,
+        "R1_gt": 0.0433,
+        "R1_all": 0.0636,
+        "wR2": 0.1309,
+        "S": 1.048,
+        "extinction": null
+      },
+      "elapsed_s": 0.35957,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 135,
+      "fit": {
+        "parameters": 135,
+        "reflections": 2304,
+        "R1_gt": 0.043480236747979274,
+        "R1_all": 0.06368070513505542,
+        "wR2": 0.13078136947774452,
+        "S": 1.0463094626775309,
+        "extinction": null
+      },
+      "input_rows": 13044,
+      "systematic_or_unusable": 630,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 46,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 0.00018023674797927602,
+        "R1_all": 8.070513505541166e-05,
+        "wR2": -0.00011863052225546955,
+        "S": -0.0016905373224691544
+      },
+      "parameter_count_with_origin": 135,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 58
+    },
+    {
+      "case": "PMC13239023",
+      "reference": {
+        "parameters": 191.0,
+        "reflections": 4097.0,
+        "R1_gt": 0.0325,
+        "R1_all": 0.043,
+        "wR2": 0.0885,
+        "S": 1.038,
+        "extinction": 0.0028
+      },
+      "elapsed_s": 0.39775,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 191,
+      "fit": {
+        "parameters": 191,
+        "reflections": 4097,
+        "R1_gt": 0.03256702119921939,
+        "R1_all": 0.04316630711477412,
+        "wR2": 0.0884692533690143,
+        "S": 1.038130676978412,
+        "extinction": 0.002784111749437673
+      },
+      "input_rows": 13951,
+      "systematic_or_unusable": 295,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 9,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 6.702119921939143e-05,
+        "R1_all": 0.0001663071147741252,
+        "wR2": -3.0746630985692414e-05,
+        "S": 0.0001306769784119588,
+        "extinction": -1.588825056232689e-05
+      },
+      "parameter_count_with_origin": 191,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "G": 3
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 14
+    },
+    {
+      "case": "PMC4051048",
+      "reference": {
+        "parameters": 281.0,
+        "reflections": 4980.0,
+        "R1_gt": 0.0413,
+        "R1_all": 0.05,
+        "wR2": 0.1221,
+        "S": 1.11,
+        "extinction": null
+      },
+      "elapsed_s": 0.49564,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 0,
+      "rank": 281,
+      "fit": {
+        "parameters": 281,
+        "reflections": 4980,
+        "R1_gt": 0.041300514976342934,
+        "R1_all": 0.050037395538508854,
+        "wR2": 0.12207215129229214,
+        "S": 1.1098402420624156,
+        "extinction": null
+      },
+      "input_rows": 25963,
+      "systematic_or_unusable": 601,
+      "unmatched_omit": [],
+      "excluded": 4,
+      "threshold_replaced": 54,
+      "solvent": null,
+      "review": [
+        "review_sigma_residual_scale"
+      ],
+      "control_review": [],
+      "delta": {
+        "parameters": 0.0,
+        "reflections": 0.0,
+        "R1_gt": 5.149763429301846e-07,
+        "R1_all": 3.739553850885119e-05,
+        "wR2": -2.784870770786152e-05,
+        "S": -0.00015975793758449264
+      },
+      "parameter_count_with_origin": 281,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "G": 2
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 11
+    },
+    {
+      "case": "PMC4120597",
+      "reference": {
+        "parameters": 203.0,
+        "reflections": 2705.0,
+        "R1_gt": 0.0395,
+        "R1_all": 0.0765,
+        "wR2": 0.0715,
+        "S": 0.777,
+        "extinction": null
+      },
+      "elapsed_s": 0.33656,
+      "converged": true,
+      "full_rank": true,
+      "gauge_directions_removed": 2,
+      "rank": 201,
+      "fit": {
+        "parameters": 201,
+        "reflections": 2705,
+        "R1_gt": 0.03951238680083114,
+        "R1_all": 0.07648623502639808,
+        "wR2": 0.07150331429358764,
+        "S": 0.7770655225716463,
+        "extinction": null
+      },
+      "input_rows": 5804,
+      "systematic_or_unusable": 74,
+      "unmatched_omit": [],
+      "excluded": 0,
+      "threshold_replaced": 2,
+      "solvent": null,
+      "review": [],
+      "control_review": [],
+      "delta": {
+        "parameters": -2.0,
+        "reflections": 0.0,
+        "R1_gt": 1.2386800831140632e-05,
+        "R1_all": -1.3764973601920749e-05,
+        "wR2": 3.314293587644568e-06,
+        "S": 6.55225716462704e-05
+      },
+      "parameter_count_with_origin": 203,
+      "validation": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "G": 4
+      },
+      "backend": "cuda-fp64",
+      "traced_rows": 10
+    }
+  ]
+}

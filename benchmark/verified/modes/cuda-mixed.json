@@ -1,0 +1,54 @@
+{
+  "ariadnexl": "0.8.0",
+  "backend": "cuda-mixed",
+  "groups": 151,
+  "modes": 288,
+  "rank": 7,
+  "fractions": [
+    0.6895712322785329,
+    0.310428767721467
+  ],
+  "scores": {
+    "audit": {
+      "background_rank": 38,
+      "chi_squared": 240.98584940993578,
+      "compressed_modes": 36,
+      "groups": 19,
+      "mode_chi_squared": 41.86224707192945,
+      "nominal_pixel_dof": 207,
+      "nominal_reduced_chi_squared": 1.164182847390994,
+      "residual_constant": 199.12360233800632,
+      "used_in_fit": false,
+      "valid_pixels": 245
+    },
+    "selection": {
+      "background_rank": 40,
+      "chi_squared": 237.30003777952385,
+      "compressed_modes": 39,
+      "groups": 20,
+      "mode_chi_squared": 69.97009587209718,
+      "nominal_pixel_dof": 219,
+      "nominal_reduced_chi_squared": 1.0835618163448577,
+      "residual_constant": 167.32994190742667,
+      "used_in_fit": false,
+      "valid_pixels": 259
+    },
+    "work": {
+      "background_rank": 224,
+      "chi_squared": 1224.0654561053764,
+      "compressed_modes": 213,
+      "groups": 112,
+      "mode_chi_squared": 198.10362592861094,
+      "nominal_pixel_dof": 1214,
+      "nominal_reduced_chi_squared": 1.0082911500044287,
+      "residual_constant": 1025.9618301767655,
+      "used_in_fit": true,
+      "valid_pixels": 1445
+    }
+  },
+  "max_abs_parameter_error": 2.5149565097137838e-08,
+  "max_abs_covariance_error": 4.0092402661673354e-10,
+  "objective": 1224.0654561053761,
+  "objective_error": -6.821210263296962e-13,
+  "changed_nonworking_data_fit_unchanged": true
+}

@@ -1,0 +1,40 @@
+{
+  "ariadnexl_version": "0.8.0",
+  "backend": "rust-cpu",
+  "groups": 11492,
+  "contributions": 14574,
+  "parameters": 632,
+  "rank": 632,
+  "initial_objective": 12427.251508380648,
+  "objective": 12427.251497476493,
+  "domain_fractions": [
+    0.5896117417696445,
+    0.4103882582303555
+  ],
+  "domain_fraction_standard_uncertainties": [
+    0.0007002476377557705,
+    0.0007002476377557705
+  ],
+  "same_parameters_max_abs_component_error": 1.7462298274040222e-09,
+  "same_parameters_max_abs_group_error": 1.979060471057892e-09,
+  "same_parameters_max_abs_covariance_error": 1.344150485360629e-14,
+  "same_parameters_max_abs_physical_covariance_error": 1.19656956326826e-16,
+  "same_parameters_max_relative_singular_value_error": 8.22675261247241e-12,
+  "verified_weighting": {
+    "GooF": 1.06972619590526,
+    "a": 0.05,
+    "anchor_scale": 28.262520293968016,
+    "archive": "weighting.json",
+    "b": 2.5,
+    "b_measured": 70.65630073492004,
+    "chi_squared": 12427.251497476494,
+    "chi_squared_sigma": 16732869.278470544,
+    "covariance": "conditional on the last frozen weights",
+    "cycles": 4,
+    "scheme": "frozen_weight_IRLS",
+    "units": "absolute",
+    "wR2": 0.13643895971575057
+  },
+  "verified_start_count": 1,
+  "selected_start": "reweighted"
+}

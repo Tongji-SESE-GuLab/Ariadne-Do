@@ -1,0 +1,5549 @@
+[
+ {
+  "pmcid": "PMC4120597",
+  "doi": "10.1107/s1600536814011520",
+  "pubYear": "2014",
+  "title": "Crystal structure of poly[[(acetato-κO){μ3-N-[(pyridin-4-yl)meth-yl]pyrazine-2-carboxamidato-κ(4) N:N (1),N (2):N (4)]copper(II)] dihydrate]: a metal-organic framework (MOF).",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4120597.1/e-70-00023-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4120597.1/e-70-00023-CuL2sup2.hkl",
+  "key": "hb0008",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hb0008",
+  "split": "excluded",
+  "block": "CuL",
+  "fcf_block": "CuL2",
+  "formula": "C13 H16 Cu N4 O5",
+  "fcf_rows": 2705,
+  "hashes": {
+   "cif": "c1b736e6c56d6dac8a522d27a26ab5cdbc2d256c2052f59e55ee227aed944d9c",
+   "fcf": "a5b2b9c0f32add3a02ef547f356652e5e4646b5078889a9494d8a677730fa9e0",
+   "html": "7b0f241935f79aade6a99f46951542288a2357f12fb3fdc4ccdd711f9d1d8c18"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0395,
+  "r1_paper": [],
+  "alerts": [
+   {
+    "code": "PLAT015",
+    "type": "5",
+    "level": "A",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT073",
+    "type": "1",
+    "level": "A",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT900",
+    "type": "1",
+    "level": "A",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "CRYSC01",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "GOODF01",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT120",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT341",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT731",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT731",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT731",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT731",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT735",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 31
+   },
+   {
+    "code": "PLAT735",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT735",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT735",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 37
+   },
+   {
+    "code": "PLAT736",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 39
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 43
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 44
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 45
+   },
+   {
+    "code": "PLAT794",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 46
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 47
+   }
+  ],
+  "report_counts": {
+   "A": 3,
+   "B": 0,
+   "C": 13,
+   "G": 5
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3914039",
+  "doi": "10.1107/s1600536813031887",
+  "pubYear": "2014",
+  "title": "Poly[bis-(μ4-2,3,5,6-tetra-fluoro-benzene-1,4-di-carboxyl-ato-κ(4) O (1):O (1'):O (4):O (4'))bis-(tetra-hydro-furan-κO)dizinc].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3914039.1/e-70-000m3-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3914039.1/e-70-000m3-Isup2.hkl",
+  "key": "is5307",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?is5307",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C24 H16 F8 O10 Zn2",
+  "fcf_rows": 5980,
+  "hashes": {
+   "cif": "e08b7a001701e008b610a3b5b0067481a6d9ffbe32c8970b18ba7ce3f64fda28",
+   "fcf": "fa1859fde745b1d94e50f725e9f638bc15c087562c16c82230a63cecbe37f3f5",
+   "html": "b5b42439e1848720c819093039dbc59de92db37e92f2e761643dd4405d52119c"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0527,
+  "r1_paper": [
+   "0.053"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT926",
+    "type": "1",
+    "level": "B",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT927",
+    "type": "1",
+    "level": "B",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT026",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "C7+O1",
+    "line": 13
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "C17",
+    "line": 14
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "C19",
+    "line": 15
+   },
+   {
+    "code": "PLAT341",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT905",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT905",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT905",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT928",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O2",
+    "line": 22
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 23
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT301",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 30
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 3,
+   "C": 12,
+   "G": 5
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3588465",
+  "doi": "10.1107/s1600536813003358",
+  "pubYear": "2013",
+  "title": "Poly[tris-(dimethyl-formamide)(μ3-2,4,6-triiodobenzene-1,3,5-tricarboxyl-ato)samarium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3588465.1/e-69-0m149-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3588465.1/e-69-0m149-Isup2.hkl",
+  "key": "cv5378",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?cv5378",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C18 H21 I3 N3 O9 Sm",
+  "fcf_rows": 2143,
+  "hashes": {
+   "cif": "90f1731d913a97c6bbcd0858adc83df77b37951bf602de5aa29bf6d2bd1d32a9",
+   "fcf": "e50ccab7c396289ca911df819f6ecf09a8b4efb75ba4d70bee74e5d27d9bca4f",
+   "html": "5cdb9ef59f71a0c2f8cd60d481a64a0667591462169f4a7bb0de0a2407c2072d"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.021,
+  "r1_paper": [
+   "0.021"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "SM1",
+    "line": 10
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N1",
+    "line": 11
+   },
+   {
+    "code": "PLAT250",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT369",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT601",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT955",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "REFLT03",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   },
+   {
+    "code": "PLAT152",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#5",
+    "line": 30
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#8",
+    "line": 32
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#51",
+    "line": 34
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#54",
+    "line": 36
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#57",
+    "line": 38
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#60",
+    "line": 40
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#62",
+    "line": 42
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#65",
+    "line": 44
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#67",
+    "line": 46
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#70",
+    "line": 48
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#73",
+    "line": 50
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#76",
+    "line": 52
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#79",
+    "line": 54
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 56
+   },
+   {
+    "code": "PLAT950",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 57
+   },
+   {
+    "code": "PLAT952",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 58
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 7,
+   "G": 20
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3343821",
+  "doi": "10.1107/s1600536812010264",
+  "pubYear": "2012",
+  "title": "Poly[(μ(4)-benzene-1,3,5-tricarboxyl-ato)bis-(N,N-dimethyl-acetamide)-terbium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343821.1/e-68-0m415-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343821.1/e-68-0m415-Isup2.hkl",
+  "key": "go2045",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?go2045",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C17 H21 N2 O8 Tb",
+  "fcf_rows": 3433,
+  "hashes": {
+   "cif": "5b1a9b4165a4c6b65b795b1f5c176ab1704aca99d39f10ec97656a17db610e84",
+   "fcf": "6c58c4a6fdf22082e27bf0c1e0e32e1baec4a2cc66fa0dc4c3daf3bb8c4e96eb",
+   "html": "a8202db589cf4e2e09dfd43024b03470fe7f494fcebe0e0bd1932551bb0822fa"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0336,
+  "r1_paper": [
+   "0.034"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "B",
+    "subject": "C14+O8",
+    "line": 8
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "B",
+    "subject": "C14+C15",
+    "line": 9
+   },
+   {
+    "code": "PLAT412",
+    "type": "2",
+    "level": "B",
+    "subject": "H15A+H16A",
+    "line": 10
+   },
+   {
+    "code": "PLAT125",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "C10+O7",
+    "line": 15
+   },
+   {
+    "code": "PLAT234",
+    "type": "4",
+    "level": "C",
+    "subject": "C12+N1",
+    "line": 16
+   },
+   {
+    "code": "PLAT234",
+    "type": "4",
+    "level": "C",
+    "subject": "C13+N1",
+    "line": 17
+   },
+   {
+    "code": "PLAT234",
+    "type": "4",
+    "level": "C",
+    "subject": "C14+N2",
+    "line": 18
+   },
+   {
+    "code": "PLAT234",
+    "type": "4",
+    "level": "C",
+    "subject": "C16+N2",
+    "line": 19
+   },
+   {
+    "code": "PLAT234",
+    "type": "4",
+    "level": "C",
+    "subject": "C17+N2",
+    "line": 20
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "O2",
+    "line": 21
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "TB1",
+    "line": 22
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N1",
+    "line": 23
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N2",
+    "line": 24
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C10",
+    "line": 25
+   },
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 26
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT973",
+    "type": "2",
+    "level": "C",
+    "subject": "TB1",
+    "line": 28
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O2",
+    "line": 29
+   },
+   {
+    "code": "PLAT003",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 32
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 34
+   },
+   {
+    "code": "PLAT128",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 36
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 37
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 38
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 39
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 40
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 41
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 4,
+   "C": 17,
+   "G": 10
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC2960511",
+  "doi": "10.1107/s1600536808026494",
+  "pubYear": "2008",
+  "title": "Poly[[tetra-aqua-(μ(6)-2,2'-diiodo-biphenyl-4,4',5,5'-tetra-carboxyl-ato)dizinc(II)] dihydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2960511.1/e-64-m1203-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2960511.1/e-64-m1203-Isup2.hkl",
+  "key": "is2308",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?is2308",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C16 H16 I2 O14 Zn2",
+  "fcf_rows": 2126,
+  "hashes": {
+   "cif": "91f08b0837d2f5a645a8fd5055b5fd692cedd46d16f2f397e512a12854c0c5b7",
+   "fcf": "289b96380319ecc0c0c0a18ca7c3bfa5a292a173692e8c9d4bfb992baa16fc8c",
+   "html": "e0bf0e16b8225f06e73a17c57e60b64aa5ab35eeca48769aec1efd1da7efae3a"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0522,
+  "r1_paper": [
+   "0.053"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT420",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT601",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT041",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT850",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "REFLT03",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 6,
+   "G": 1
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC2977363",
+  "doi": "10.1107/s1600536809028566",
+  "pubYear": "2009",
+  "title": "Poly[bis-(N,N-dimethyl-formamide)(μ-formato)(μ(5)-4-oxidoisophthalato)dizinc(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2977363.1/e-65-0m990-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2977363.1/e-65-0m990-Isup2.hkl",
+  "key": "xu2557",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?xu2557",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C15 H18 N2 O9 Zn2",
+  "fcf_rows": 3343,
+  "hashes": {
+   "cif": "5879c2fddfc38081b13ea553f0f33121663386eb05b51e4be8e8f3a8f91880c1",
+   "fcf": "c74dc2714ab78fff6c3d1bb2e43e1dbc04563d0de25135802f8c7abf6c81ef08",
+   "html": "b20458c50b597a87913ad5e59fa8e48557e3923dd10bd7278de1413e4e7a4f9d"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0415,
+  "r1_paper": [
+   "0.042"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 20
+   },
+   {
+    "code": "PLAT250",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT128",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#12",
+    "line": 25
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#16",
+    "line": 27
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#28",
+    "line": 29
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#32",
+    "line": 31
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 4,
+   "G": 6
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3120381",
+  "doi": "10.1107/s1600536811017661",
+  "pubYear": "2011",
+  "title": "Poly[dinitrato[μ(3)-2,4,6-tris-(4-pyrid-yl)-1,3,5-triazine]cobalt(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120381.1/e-67-0m751-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120381.1/e-67-0m751-Isup2.hkl",
+  "key": "tk2740",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?tk2740",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C18 H12 Co N8 O6",
+  "fcf_rows": 3710,
+  "hashes": {
+   "cif": "b195504b9b26502e6efa5a6a9d1e4a03f0530caa926ddd5414da5bdde6c89006",
+   "fcf": "de9b04037f348082eeb61903353673dad11c4be2f710459d6f6bc7a259246867",
+   "html": "37d8fae8122d3725ed35f413e3d33cfa52286e449f2de811007319e31e83350d"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0401,
+  "r1_paper": [
+   "0.040"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "B",
+    "subject": "CO1+O5",
+    "line": 7
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "B",
+    "subject": "O5",
+    "line": 8
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "N2+O4",
+    "line": 11
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "N2+O6",
+    "line": 12
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CO1+O1",
+    "line": 13
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CO1+O2",
+    "line": 14
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "CO1",
+    "line": 15
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N2",
+    "line": 16
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N4",
+    "line": 17
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N5",
+    "line": 18
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C8",
+    "line": 19
+   },
+   {
+    "code": "PLAT250",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 2,
+   "C": 11,
+   "G": 2
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3151839",
+  "doi": "10.1107/s1600536811021027",
+  "pubYear": "2011",
+  "title": "Poly[bis[μ-1,3-bis-(imidazol-1-ylmeth-yl)benzene-κN:N]bis-(nitrato-κO)cadmium].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3151839.1/e-67-0m899-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3151839.1/e-67-0m899-Isup2.hkl",
+  "key": "hp2007",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hp2007",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C28 H28 Cd N10 O6",
+  "fcf_rows": 2578,
+  "hashes": {
+   "cif": "447d9caf1dca1009b7e97eb321c23c92805779d158c12f139655518a4b0f5b87",
+   "fcf": "b1cead8d403415430da657b6ff844313197265c323b8268772f7cac5ec3712a8",
+   "html": "19724f44ea7adabf33bca7a883700ee6104a731031e6b3904fbf9f4858848d03"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0443,
+  "r1_paper": [
+   "0.044"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT094",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "CD1",
+    "line": 8
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "N5",
+    "line": 9
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT971",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT003",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 11,
+   "G": 4
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3238732",
+  "doi": "10.1107/s1600536811049622",
+  "pubYear": "2011",
+  "title": "Poly[(μ(4)-benzene-1,3,5-tricarboxyl-ato)bis-(dimethyl sulfoxide-κO)-neodymium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3238732.1/e-67-m1833-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3238732.1/e-67-m1833-Isup2.hkl",
+  "key": "jj2108",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?jj2108",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C13 H15 Nd O8 S2",
+  "fcf_rows": 3008,
+  "hashes": {
+   "cif": "f25a19672636c1ea2fa5a3555ba943e2a97b877966c63c8e63558465f077eaba",
+   "fcf": "d725cd0485c3177b9642765d852b93f0015733ed223fce7aba45f618e1cb611d",
+   "html": "4d39ec0b4e24e61af66b677f6f5717eb6ccf375259ff363773147b35fb7b3375"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.00030000000000285354,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0385,
+  "r1_paper": [
+   "0.039"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT094",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "ND1",
+    "line": 12
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "S1",
+    "line": 13
+   },
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT922",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT923",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT971",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT128",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 9,
+   "G": 8
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC2969203",
+  "doi": "10.1107/s1600536809019199",
+  "pubYear": "2009",
+  "title": "Poly[μ-5-ammonio-isophthalato-aqua-μ-oxalato-dysprosium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2969203.1/e-65-0m750-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2969203.1/e-65-0m750-Isup2.hkl",
+  "key": "dn2450",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?dn2450",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C10 H8 Dy N O9",
+  "fcf_rows": 2089,
+  "hashes": {
+   "cif": "283c20e6ffbf409ea60da700ae3d91cbed59a9f95de3c85d342e48939a36c1cc",
+   "fcf": "c22514d567cd36746393e85fbbd72936ca9cdcebfaedc0bc6339afce7002df82",
+   "html": "799f92d64de626952582b669f33aee8bbd3f484c99621894b040157bd02f84f3"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0002999999999993008,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0264,
+  "r1_paper": [
+   "0.026"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "DY1+O2",
+    "line": 7
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "DY1+O6",
+    "line": 8
+   },
+   {
+    "code": "PLAT480",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "ABSTM02",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT062",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT804",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 3
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3089120",
+  "doi": "10.1107/s1600536811015005",
+  "pubYear": "2011",
+  "title": "Poly[{μ(3)-3-[4-(1H-imidazol-1-yl-methyl)phen-yl]prop-2-enoato-κN:η:κO}copper(I)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3089120.1/e-67-0m640-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3089120.1/e-67-0m640-Isup2.hkl",
+  "key": "ng5155",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?ng5155",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C13 H11 Cu N2 O2",
+  "fcf_rows": 2105,
+  "hashes": {
+   "cif": "715d6f91c8abcb45ecd47d42b90923a442536c653c981feeb5f1c73855222613",
+   "fcf": "be1006e3d46c8119a80da37be08393721e0b5ab58b1934343239c0d3948c711f",
+   "html": "cd837194da77317d889c4a1800eeda8689041a69e044668aa4313d28cec42691"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 9.999999999976694e-05,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.042,
+  "r1_paper": [
+   "0.042"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT341",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT366",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT915",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "REFLT03",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT794",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 5
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3120444",
+  "doi": "10.1107/s160053681101779x",
+  "pubYear": "2011",
+  "title": "Poly[di-μ(2)-chlorido-tri-μ(2)-terephthalato-tetra-lead(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120444.1/e-67-0m761-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120444.1/e-67-0m761-Isup2.hkl",
+  "key": "wm2483",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?wm2483",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C24 H12 Cl2 O12 Pb4",
+  "fcf_rows": 2298,
+  "hashes": {
+   "cif": "312eab037c898c87f7998f1ac6085b20e77c8c1a22ca36dccacee9e0467c1c54",
+   "fcf": "4d484911701ec1c5c3a09d227ef2c153d4ffa4400078de69ed5556f7fb638331",
+   "html": "c778245b89813837da67b42896597755b99378644ea9e2820353544d15d2a945"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.032,
+  "r1_paper": [
+   "0.032"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT213",
+    "type": "2",
+    "level": "C",
+    "subject": "C2",
+    "line": 9
+   },
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "G": 3
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3344300",
+  "doi": "10.1107/s160053681201286x",
+  "pubYear": "2012",
+  "title": "Poly[[tri-μ(3)-hydroxido-tris-(μ(4)-pyridine-2,5-dicarboxyl-ato)trineodymium(III)] monohydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3344300.1/e-68-0m541-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3344300.1/e-68-0m541-Isup2.hkl",
+  "key": "qk2031",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?qk2031",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C21 H14 N3 Nd3 O16",
+  "fcf_rows": 1679,
+  "hashes": {
+   "cif": "74daa90ea8bddce4c939cf56d3e500f8591401540569f88804c0893a4619f40b",
+   "fcf": "99fda73fe4c4eb13f66668be1de9c8285797fba3e5c9dda7f96fa638f1d929c6",
+   "html": "72d860352be5ba5b5d34df6156e6a066216c0ec6e9bd8fcc6e4f5adf7cca0b03"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0002999999999993008,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0188,
+  "r1_paper": [
+   "0.019"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT306",
+    "type": "2",
+    "level": "A",
+    "subject": "O1W",
+    "line": 7
+   },
+   {
+    "code": "PLAT430",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT430",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT430",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT041",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 41
+   },
+   {
+    "code": "PLAT068",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 42
+   },
+   {
+    "code": "PLAT250",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 43
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 44
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 45
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 46
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 47
+   },
+   {
+    "code": "FORMU01",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 50
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 54
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 55
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 66
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 67
+   },
+   {
+    "code": "PLAT152",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 68
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "ND1+O5",
+    "line": 69
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 70
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 71
+   }
+  ],
+  "report_counts": {
+   "A": 1,
+   "B": 3,
+   "C": 8,
+   "G": 9
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC2983238",
+  "doi": "10.1107/s1600536810036111",
+  "pubYear": "2010",
+  "title": "Poly[μ(6)-adipato-diaquadi-μ(2)-oxalato-digadolinium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2983238.1/e-66-m1263-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2983238.1/e-66-m1263-Isup2.hkl",
+  "key": "su2209",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?su2209",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C10 H12 Gd2 O14",
+  "fcf_rows": 1236,
+  "hashes": {
+   "cif": "5778700f477273891429c431798d9de24c4b066cb401806f03106cb25814c00e",
+   "fcf": "13c2169f68cb4ebe71914485b70b60098f40da620dfc366e60e1046397e73037",
+   "html": "f3a075e89f973c00696bb4904d665a7b120f710175a178fdb92f6b2ba3d75178"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0226,
+  "r1_paper": [
+   "0.023"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT029",
+    "type": "3",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT088",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT913",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT041",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT301",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 6,
+   "G": 3
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC2970178",
+  "doi": "10.1107/s1600536809034370",
+  "pubYear": "2009",
+  "title": "Poly[diaqua-μ(2)-oxalato-di-μ(4)-terephthalato-dilutetium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2970178.1/e-65-m1157-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2970178.1/e-65-m1157-Isup2.hkl",
+  "key": "nk2003",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?nk2003",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C18 H12 Lu2 O14",
+  "fcf_rows": 1962,
+  "hashes": {
+   "cif": "dcc87043b333a5f3424bb7029189722662664283157a4e3ef1511e8029314f95",
+   "fcf": "ae6d43aada7da0c467c568ed410f1fc9cb6a37738849715481f0988623f28ca4",
+   "html": "d65366070af623fbe4634ddaecb3d6cff55d9b90c7aa9b0be687e7c12093d761"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0164,
+  "r1_paper": [
+   "0.016"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT029",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT154",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 10
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 1,
+   "G": 1
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3152069",
+  "doi": "10.1107/s1600536811020009",
+  "pubYear": "2011",
+  "title": "Poly[[aqua-tris-(μ-benzene-1,4-dicarboxyl-ato)tricobalt(II)] methanol monosolvate monohydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3152069.1/e-67-0m841-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3152069.1/e-67-0m841-Isup2.hkl",
+  "key": "nc2230",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?nc2230",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C25 H20 Co3 O15",
+  "fcf_rows": 5751,
+  "hashes": {
+   "cif": "f84854aa1506e75e05da4f9bbb0ff038340eeca31ffe1eba6051d02b852be399",
+   "fcf": "18bfc60ebe89a968bd75146bb190f12ac7f0f876447b2b1465a43c62bfe7a9fc",
+   "html": "c6c0c02bfa530a684c2d11a0501c770a2d0469ef0463e081fa0fac87759c7d8d"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0508,
+  "r1_paper": [
+   "0.051"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT918",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 1
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3772420",
+  "doi": "10.1107/s1600536813015626",
+  "pubYear": "2013",
+  "title": "Poly[hexa-aqua-(μ9-cyclo-hexane-1,2,3,4,5,6-hexa-carboxyl-ato)trimanganese(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3772420.1/e-69-0m384-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3772420.1/e-69-0m384-Isup2.hkl",
+  "key": "bx2441",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?bx2441",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C12 H18 Mn3 O18",
+  "fcf_rows": 1200,
+  "hashes": {
+   "cif": "f0fb9a3692b1aa52b5fda3bf0fb03b4d030fc18e4eae948afc5dcf1bfdec2e55",
+   "fcf": "0557abf5ea3aea37a26c87bcb703960907eb61421ed86dd615ab67a697e4b1bd",
+   "html": "840e64756835ea67a1f05e45ea85d0e0bb50165d3f840f4287e78042db9fc016"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.025,
+  "r1_paper": [
+   "0.025"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT094",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT314",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT083",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "MN1+O1W",
+    "line": 17
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#23",
+    "line": 18
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT793",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT793",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 2,
+   "G": 12
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC4257313",
+  "doi": "10.1107/s1600536814022806",
+  "pubYear": "2014",
+  "title": "Crystal structure of poly[[{μ2-1,4-bis[(1H-imid-azol-1-yl)methyl]benzene}[μ6-5-(4-carboxylatophenoxy)isophthalato]-μ3-hydroxido-dicobalt(II)] 0.25-hydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4257313.1/e-70-0m376-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4257313.1/e-70-0m376-Isup2.hkl",
+  "key": "wm5040",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?wm5040",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C29 H22.5 Co2 N4 O8.25",
+  "fcf_rows": 5314,
+  "hashes": {
+   "cif": "177243bae214a1d71d6e2b7c6e73ac5d995a7f49c3a268121d1b6cacb56b15ff",
+   "fcf": "edb5c50470a5d4781b5150222cfc0041ecb1777ca925feaee97ac1d0d69c3097",
+   "html": "4c8f3023c6c73ca10b9dc5644cac84f16a43ebb622cae2fb584f1dd7c3227206"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0365,
+  "r1_paper": [
+   "0.037"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT420",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT430",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT041",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT077",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "FORMU01",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 32
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 34
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT154",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 36
+   },
+   {
+    "code": "PLAT302",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 37
+   },
+   {
+    "code": "PLAT311",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 38
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#95",
+    "line": 39
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#96",
+    "line": 41
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#97",
+    "line": 43
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#108",
+    "line": 45
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#109",
+    "line": 47
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#123",
+    "line": 49
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 51
+   },
+   {
+    "code": "PLAT804",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 52
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 53
+   },
+   {
+    "code": "PLAT899",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 54
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 55
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 56
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 2,
+   "C": 3,
+   "G": 22
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3515118",
+  "doi": "10.1107/s1600536812042444",
+  "pubYear": "2012",
+  "title": "Poly[di-μ(3)-hy-droxy[μ(4)-5-(4-carb-oxy-phen-yl)pyridine-2-carboxyl-ato-κ(5)N,O(2):O(2'):O(4):O(4')]dicadmium].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3515118.1/e-68-m1364-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3515118.1/e-68-m1364-Isup2.hkl",
+  "key": "is5190",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?is5190",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C13 H9 Cd2 N O6",
+  "fcf_rows": 2448,
+  "hashes": {
+   "cif": "9a1312802209051fa6946092c343f7cd54aaf5992a7198f4f03297a0a97b07a7",
+   "fcf": "7c9b86986bd1034c29d75bb08f8d1c4f58ee1f748f0610ead7d046db2d81c92e",
+   "html": "0182359d6018e3e5a1a86c2e5d38041ee7ba116ec981d25fbf97f546e0d8684f"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 9.999999999976694e-05,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0367,
+  "r1_paper": [
+   "0.037"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT973",
+    "type": "2",
+    "level": "C",
+    "subject": "CD2",
+    "line": 9
+   },
+   {
+    "code": "PLAT973",
+    "type": "2",
+    "level": "C",
+    "subject": "CD1",
+    "line": 10
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 11
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 12
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O4",
+    "line": 13
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 14
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "CD1+O3",
+    "line": 22
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 8,
+   "G": 9
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3435576",
+  "doi": "10.1107/s1600536812032916",
+  "pubYear": "2012",
+  "title": "Poly[[diaqua-bis-(μ-oxalato-κ(4)O(1),O(2):O(1'),O(2'))bis-(μ(3)-5-oxidopyridin-1-ium-3-carboxyl-ato-κ(3)O(3):O(3'):O(5))diholmium(III)] dihydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3435576.1/e-68-m1146-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3435576.1/e-68-m1146-Isup2.hkl",
+  "key": "hy2567",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2567",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C16 H16 Ho2 N2 O18",
+  "fcf_rows": 2295,
+  "hashes": {
+   "cif": "768cfc8e56f02a0901fc303ba44b97f40838f17e08f37a93b031f7a0e9616b8a",
+   "fcf": "fc91797cb260387b707dd9c5df825a447f06d2876abe03ee7197d92b038636f2",
+   "html": "5e3c7d7997aebfa516588db4378cad45cc10307d8709b39028b55a17246996b9"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0004999999999988347,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0158,
+  "r1_paper": [
+   "0.016"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT029",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT154",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 8
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3379187",
+  "doi": "10.1107/s160053681202394x",
+  "pubYear": "2012",
+  "title": "Poly[bis-(μ(7)-3-sulfonato-l-alaninato)sodiumzinc].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3379187.1/e-68-0m849-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3379187.1/e-68-0m849-Isup2.hkl",
+  "key": "zj2077",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?zj2077",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C6 H10 N2 Na2 O10 S2 Zn",
+  "fcf_rows": 1293,
+  "hashes": {
+   "cif": "ac557c6967bc0e25f3e03e83bece8877d554599e1f0bb3086812a19dfd864792",
+   "fcf": "278baef7a388494bc28e97fbb082d72042608b06d66d59de810d6140bc4e112a",
+   "html": "a0db7c1969f9163182d68c044d5b917bae92529369e4967077d0e3a4ecf11bbd"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.027,
+  "r1_paper": [
+   "0.027"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "N1",
+    "line": 9
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT194",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT196",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT793",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 7
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3201354",
+  "doi": "10.1107/s1600536811039080",
+  "pubYear": "2011",
+  "title": "Poly[[diaquabis(2,2'-bipyridine-κN,N')(μ(3)-5-hydroxyisophthalato-κO,O:O,O:O)(μ(3)-5-hydroxy-isophthalato-κO,O:O:O)(μ(2)-5-hydroxyisophthalato-κO,O:O)didysprosium(III)] dihydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3201354.1/e-67-m1473-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3201354.1/e-67-m1473-Isup2.hkl",
+  "key": "hy2467",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2467",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C44 H36 Dy2 N4 O19",
+  "fcf_rows": 8024,
+  "hashes": {
+   "cif": "5bde6c69583e3e8c4be71b83cedf3ebf6c93e267664b7797715857b485449515",
+   "fcf": "c25f7bdd0935f691d25cd4bb10e92c4cbf6ff60f33cfde1accd41a3070590cfc",
+   "html": "58d58441f303fc4761a6a5e0fc9dd226f1822b660c55d790594c83c43bbef9ed"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0347,
+  "r1_paper": [
+   "0.035"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT420",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT971",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT094",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT213",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 12
+   },
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "C34+N2",
+    "line": 15
+   },
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT601",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT003",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT083",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT154",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "DY1+O3",
+    "line": 27
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 30
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 2,
+   "C": 9,
+   "G": 9
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3212176",
+  "doi": "10.1107/s1600536811027668",
+  "pubYear": "2011",
+  "title": "Poly[aqua-[μ(5)-5-(isonicotinamido)-isophthalato][μ(4)-5-(isonicotinamido)-isophthalato]cerium(III)silver(I)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3212176.1/e-67-m1107-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3212176.1/e-67-m1107-Isup2.hkl",
+  "key": "hy2446",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2446",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C28 H18 Ag Ce N4 O11",
+  "fcf_rows": 4777,
+  "hashes": {
+   "cif": "ea3028aecbcc3c95504b621b6d4640eb33f9962c9d65af06f70ceefb030392c1",
+   "fcf": "85922cbf871af20355cf74e0bf1baace0dea0e34af1e17c9f1368a0ae228999a",
+   "html": "b38b638af86a59e78bbd652323bcf32ce2597a14a343976e4ca26fbeeee8a238"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0347,
+  "r1_paper": [
+   "0.035"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CE1+O1W",
+    "line": 7
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT804",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 7
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3051459",
+  "doi": "10.1107/s1600536810054486",
+  "pubYear": "2011",
+  "title": "Poly[μ-aqua-μ(4)-terephthalato-strontium].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3051459.1/e-67-0m282-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3051459.1/e-67-0m282-Isup2.hkl",
+  "key": "bx2340",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?bx2340",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C8 H6 O5 Sr",
+  "fcf_rows": 1523,
+  "hashes": {
+   "cif": "2c8b00476f7787bb01f01a807b8eacdbed948e76e918c67b89c711ec27ac7b96",
+   "fcf": "980b1517d12152d62ba2005d201747821b2b670f8c5e71f138b551059e890b60",
+   "html": "02a9e0e3abf86f447e08e16a4a001511b062a1921b9a1eb7ec0eabf549545539"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.027,
+  "r1_paper": [
+   "0.027"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT913",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT774",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT774",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 4,
+   "G": 2
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3120526",
+  "doi": "10.1107/s1600536811018721",
+  "pubYear": "2011",
+  "title": "Poly[diaqua-(μ(4)-benzene-1,2,4,5-tetra-carboxyl-ato)[μ(2)-1,4-bis-(3-pyridyl-meth-yl)piperazine]dizinc(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120526.1/e-67-0m784-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3120526.1/e-67-0m784-Isup2.hkl",
+  "key": "zk2007",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?zk2007",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C26 H26 N4 O10 Zn2",
+  "fcf_rows": 3096,
+  "hashes": {
+   "cif": "2c98fc313c7980c45ecb9f4c06fbd319ee065bcc6f398aab0318db73c930c186",
+   "fcf": "eb5c604feb4b7e3b0bd4db3c0dddc207487a01d93e46eaa36f836c8c88e54e3e",
+   "html": "eb4d142f515287566c5882c1358a7b8f9f8c5e39374f98619c9ec5c192ffd2e2"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0277,
+  "r1_paper": [
+   "0.028"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT125",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 4,
+   "G": 4
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3247557",
+  "doi": "10.1107/s1600536811044485",
+  "pubYear": "2011",
+  "title": "Poly[tetra-n-butyl-ammonium [(μ(5)-benzene-1,3,5-tricarboxyl-ato)(μ(4)-benzene-1,3,5-tricarboxyl-ato)-μ(3)-hydroxido-trizincate] 0.25-hydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3247557.1/e-67-m1641-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3247557.1/e-67-m1641-Isup2.hkl",
+  "key": "zs2153",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?zs2153",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C34 H43 N O13.25 Zn3",
+  "fcf_rows": 9492,
+  "hashes": {
+   "cif": "a3694ab2bebb79625a71d1229b90dc36281826689bc45f7e579fdfe0ee8032ae",
+   "fcf": "007d1b76a9f89d43edd833f4cac1c1d32054e67b2f028cf39d252ecedbe89a42",
+   "html": "b2934bc726e77bef9f91181021de176fa9cac2b6f821780fbefa7f6c1e8d8544"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0372,
+  "r1_paper": [
+   "0.037"
+  ],
+  "alerts": [
+   {
+    "code": "SYMMS02",
+    "type": "1",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT919",
+    "type": "3",
+    "level": "B",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT934",
+    "type": "3",
+    "level": "B",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT165",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C232",
+    "line": 19
+   },
+   {
+    "code": "PLAT311",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT913",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "FORMU01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 31
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 32
+   },
+   {
+    "code": "PLAT153",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 34
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "O5+ZN1",
+    "line": 36
+   },
+   {
+    "code": "PLAT302",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 37
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 3,
+   "C": 9,
+   "G": 8
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3200680",
+  "doi": "10.1107/s1600536811034477",
+  "pubYear": "2011",
+  "title": "Poly[μ-aqua-diaqua(μ(3)-1H-benzimid-azole-5-carboxylato-κN:O,O')(μ(2)-1H-benzimidazole-5-carboxylato-κN:O:O')-μ(5)-sulfato-μ(4)-sulfato-tri-cadmium].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3200680.1/e-67-m1312-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3200680.1/e-67-m1312-Isup2.hkl",
+  "key": "hy2460",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2460",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C16 H16 Cd3 N4 O15 S2",
+  "fcf_rows": 3935,
+  "hashes": {
+   "cif": "566352e4b682d7d3a8a399ed1a6fa56454155ea1898e9cfe78c75b5024e4e74a",
+   "fcf": "b33c91314d96046925c48b51ebb7dc23bf5422a9f0a3b839998240e1be96fa18",
+   "html": "3c00a4a0d68f832ff99921778b2dedae8a0f2a15fbae639b5c256b260602fcb0"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0252,
+  "r1_paper": [
+   "0.025"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT934",
+    "type": "3",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CD1+O1W",
+    "line": 10
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CD1+O3",
+    "line": 11
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "CD3+O5",
+    "line": 12
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT003",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT154",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "CD3+O7",
+    "line": 21
+   },
+   {
+    "code": "PLAT804",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 5,
+   "G": 8
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3274850",
+  "doi": "10.1107/s1600536811055358",
+  "pubYear": "2012",
+  "title": "Poly[[aqua-μ(6)-benzene-1,2,3-tricarboxyl-ato-μ(3)-hydroxido-dizinc] hemihydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3274850.1/e-68-0m103-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3274850.1/e-68-0m103-Isup2.hkl",
+  "key": "su2346",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?su2346",
+  "split": "dev",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C9 H7 O8.50 Zn2",
+  "fcf_rows": 2048,
+  "hashes": {
+   "cif": "942767b28773e3f829e48d54c2a44c2e985b9d5fec83f2ba90de834db3e5d623",
+   "fcf": "3e4f34389d3809ea4c45f9f266a160e2607e30fb0fbfd1c1fa5d2603b7bfc88f",
+   "html": "5e86e9d3a9b42aac51a1bf9bee70601da07a832ad065c1ee31a0248ffeceb2d3"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0348,
+  "r1_paper": [
+   "0.035"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT420",
+    "type": "2",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT341",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O2W",
+    "line": 15
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O2W",
+    "line": 16
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 17
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 18
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 19
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O1W",
+    "line": 20
+   },
+   {
+    "code": "FORMU01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 30
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 31
+   },
+   {
+    "code": "PLAT152",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 32
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 34
+   },
+   {
+    "code": "PLAT302",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT432",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 36
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#8",
+    "line": 37
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#18",
+    "line": 39
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#22",
+    "line": 41
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#25",
+    "line": 43
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#30",
+    "line": 45
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 47
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 48
+   },
+   {
+    "code": "PLAT790",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 49
+   },
+   {
+    "code": "PLAT790",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 51
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 53
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 54
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 55
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 11,
+   "G": 22
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC4011292",
+  "doi": "10.1107/s1600536814008083",
+  "pubYear": "2014",
+  "title": "Poly[(μ3-3,5-diisopropyl-4H-1,2,4-triazolato-κ(3) N:N':N'')silver(I)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4011292.1/e-70-0m189-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4011292.1/e-70-0m189-Isup2.hkl",
+  "key": "xu5742",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?xu5742",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C8 H14 Ag N3",
+  "fcf_rows": 1646,
+  "hashes": {
+   "cif": "0a42e4b0ee5fcff03c45abd7b801a33d735b6e442c393617063baf26d4320533",
+   "fcf": "8f5f3e9fcbaceaca8ff7f43298b8a8d8bbf6eb26df03b1643a08078b84f2fff4",
+   "html": "5a58960ce8ca000e8df51c73755e92ef3a05d3881c9eaf038c7a83574f883853"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0005000000000006111,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0167,
+  "r1_paper": [
+   "0.017"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "B",
+    "subject": "AG1+N3",
+    "line": 7
+   },
+   {
+    "code": "PLAT090",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT220",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C2",
+    "line": 12
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C6",
+    "line": 13
+   },
+   {
+    "code": "PLAT250",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT913",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT915",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT083",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 8,
+   "G": 6
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC4011297",
+  "doi": "10.1107/s1600536814006011",
+  "pubYear": "2014",
+  "title": "Poly[(μ4-decanedio-ato)cobalt(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4011297.1/e-70-0m159-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4011297.1/e-70-0m159-Isup2.hkl",
+  "key": "zs2284",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?zs2284",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C10 H16 Co O4",
+  "fcf_rows": 2477,
+  "hashes": {
+   "cif": "036217e34ad8bf9acd3f2f3b182d059d20bc493a63b6b91e7740cd78e9cfde52",
+   "fcf": "1d583f0321746ae30bb372b74fa332415540c612c23461b1af737788b36c2bcb",
+   "html": "5d958b0fa2c270754510ac7bd609fbb00e44527592c68219b1a2ccff593b145a"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.005000000000009663,
+  "R1_reported": 0.0466,
+  "r1_paper": [
+   "0.047"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT029",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT341",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT906",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT918",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT926",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT927",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT083",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "CO1+O3",
+    "line": 19
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 7,
+   "G": 5
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3885003",
+  "doi": "10.1107/s1600536813030067",
+  "pubYear": "2013",
+  "title": "Poly[di-μ9-citrato-tetra-sodiumzinc].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3885003.1/e-69-0m672-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3885003.1/e-69-0m672-Isup2.hkl",
+  "key": "hy2639",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2639",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C12 H10 Na4 O14 Zn",
+  "fcf_rows": 1831,
+  "hashes": {
+   "cif": "cbc6f677bae4b1e1674088e1827099c0527fcc7ea85d106641946a37cc6d8616",
+   "fcf": "4968d22e18a1129f5089355ef877347164a2cb21b8903943b542dd6e48c38ae8",
+   "html": "3c4c98b9e28c678d80f501b587f6da46a8e6856df3ae85735320185607972468"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.00019999999999953388,
+  "max_angle_delta": 0.0020000000000095497,
+  "R1_reported": 0.0367,
+  "r1_paper": [
+   "0.037"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT906",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT793",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 1,
+   "G": 7
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3297221",
+  "doi": "10.1107/s1600536812004370",
+  "pubYear": "2012",
+  "title": "Poly[bis-(μ-azido-κN:N)[μ-1,2-bis-(imid-azol-1-yl)ethane-κN:N]cadmium].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3297221.1/e-68-0m253-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3297221.1/e-68-0m253-Isup2.hkl",
+  "key": "gk2436",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?gk2436",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C8 H10 Cd N10",
+  "fcf_rows": 2324,
+  "hashes": {
+   "cif": "096e0e876880c7fa621b4707b71a182d21bc7ec0ef86890fb59339bd1669f177",
+   "fcf": "4aef9621cf6502d6ce4ed7a2e1af5be0b40358e60d0f2c630339fa4f6fc973f5",
+   "html": "2485207ff6822235b49187c13460157c6f286947c6d5a4172be62d98b9ae04b6"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.00039999999999906777,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0227,
+  "r1_paper": [
+   "0.023"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 1,
+   "G": 3
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3414099",
+  "doi": "10.1107/s1600536812029546",
+  "pubYear": "2012",
+  "title": "Poly[tetra-aqua-bis-(μ(4)-thio-phene-2,5-dicarboxyl-ato)(μ(2)-thio-phene-2,5-dicarboxyl-ato)dieuropium(III)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3414099.1/e-68-m1024-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3414099.1/e-68-m1024-Isup2.hkl",
+  "key": "rk2364",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?rk2364",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C18 H14 Eu2 O16 S3",
+  "fcf_rows": 2634,
+  "hashes": {
+   "cif": "c66e5bd2c376ed9a0a2525ea190a3e2a0603f1bb5ce9f23720150ccf505cca7e",
+   "fcf": "dd3ebbb847dfafd95835f9ccc8b145ecda73314c40ca61ab77c220e079161f9c",
+   "html": "91797e22773b7e64dd0eeffdc1ea45dc1c16263a526996ac3bfb14b822dfd9ae"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 9.999999999976694e-05,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0353,
+  "r1_paper": [
+   "0.035"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O8",
+    "line": 11
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O8",
+    "line": 12
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O4",
+    "line": 13
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 14
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 15
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O7",
+    "line": 16
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 17
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT164",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 11,
+   "G": 5
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3343847",
+  "doi": "10.1107/s1600536812011245",
+  "pubYear": "2012",
+  "title": "Poly[bis(μ-purin-9-ido-κ(2)N(7):N(9))zinc].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343847.1/e-68-0m449-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343847.1/e-68-0m449-Isup2.hkl",
+  "key": "vn2034",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?vn2034",
+  "split": "test",
+  "block": "global",
+  "fcf_block": "I",
+  "formula": "C10 H6 N8 Zn",
+  "fcf_rows": 2336,
+  "hashes": {
+   "cif": "369e1760e66c219bc9bacf38579e8a5f69f7f2d11ee3ff04c4b90f8da5aa99bd",
+   "fcf": "a1af3d14d5fae5690e99e0ad633aa566a2d7c8a80247cb03ee97126f2fb8b97b",
+   "html": "0e2a12a07c4eb8706b8990c0c13e1eaee828f0fcb58c0e5e1f43c418d109a550"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0242,
+  "r1_paper": [
+   "0.024"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT230",
+    "type": "2",
+    "level": "C",
+    "subject": "C7+N4",
+    "line": 7
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT915",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "REFLT03",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 26
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "G": 4
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3793704",
+  "doi": "10.1107/s1600536813020631",
+  "pubYear": "2013",
+  "title": "catena-Poly[ammonium [aqua-bis-(μ-2,3,5,6-tetra-oxo-4-nitro-pyridin-4-ido)argentate(I)]].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3793704.1/e-69-0m477-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3793704.1/e-69-0m477-Isup2.hkl",
+  "key": "pj2004",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?pj2004",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C10 H8 Ag N5 O13",
+  "fcf_rows": 2768,
+  "hashes": {
+   "cif": "fececa043d26f366eae01be4622f9d1a04597c4ec6ae251c324ca447f96ab920",
+   "fcf": "8da5101d4284de6a07e5f92bf3e4221d48e0656198e28b55e07489a0abf277af",
+   "html": "bb09823a72750adc6eafc9f5b523e0ded9a150f9abfe27c550e20c76bb090156"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0214,
+  "r1_paper": [
+   "0.021"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT088",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT369",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT369",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT369",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT369",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "AG1+O11",
+    "line": 22
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "AG1+O72",
+    "line": 23
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "AG1+O8",
+    "line": 24
+   },
+   {
+    "code": "PLAT779",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 25
+   },
+   {
+    "code": "PLAT779",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT779",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT779",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 31
+   },
+   {
+    "code": "PLAT779",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 33
+   },
+   {
+    "code": "PLAT790",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 37
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 38
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 39
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 6,
+   "G": 19
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3297243",
+  "doi": "10.1107/s1600536812002462",
+  "pubYear": "2012",
+  "title": "Poly[[penta-aqua-(μ(4)-pyridine-2,4,6-tri-carboxyl-ato)(μ(3)-pyridine-2,4,6-tri-carboxyl-ato)disamarium(III)] mono-hydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3297243.1/e-68-0m287-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3297243.1/e-68-0m287-Isup2.hkl",
+  "key": "cv5233",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?cv5233",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C16 H16 N2 O18 Sm2",
+  "fcf_rows": 4963,
+  "hashes": {
+   "cif": "ae62c54c314776236e60fdc5d5bf936909d2597b72934b35e4daac72bf80254f",
+   "fcf": "fcc1e614bae0fed392953d8b12ee9b8777baad99d8b04cc20d2cec0e3d63f229",
+   "html": "2a6257bc9187d33e7e909969e6d1c22e65aa62516e43d775c859407f57c9a651"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0004000000000026205,
+  "max_angle_delta": 0.0010000000000047748,
+  "R1_reported": 0.0183,
+  "r1_paper": [
+   "0.018"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT934",
+    "type": "3",
+    "level": "B",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT430",
+    "type": "2",
+    "level": "C",
+    "subject": "",
+    "line": 10
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O8",
+    "line": 14
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT006",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT128",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "O7+SM1",
+    "line": 24
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "O9+SM1",
+    "line": 25
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "O12+SM1",
+    "line": 26
+   },
+   {
+    "code": "PLAT432",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 1,
+   "C": 5,
+   "G": 12
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3772411",
+  "doi": "10.1107/s1600536813015262",
+  "pubYear": "2013",
+  "title": "Poly[[diaqua-tris(μ2-4,4'-bi-pyridine)-bis[μ2-2-(carb-oxylato-methyl-sulfan-yl)nicotinato]dicobalt(II)] 1.3-hydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3772411.1/e-69-0m371-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3772411.1/e-69-0m371-Isup2.hkl",
+  "key": "wm2744",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?wm2744",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C46 H40.6 Co2 N8 O11.3 S2",
+  "fcf_rows": 5439,
+  "hashes": {
+   "cif": "c1dc4776899ac60923f3346a7162c3a31eae26aea6f1253e40d5d8b5396a28c6",
+   "fcf": "aefc524e824bc2dfaf5c71fe5d63186e0d36ee8440dfbf33c662325d631bf021",
+   "html": "eb0428294d459051b9e2bed349fa5be549f7654e4e9d9eba13853f1c7c5085f9"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0325,
+  "r1_paper": [
+   "0.033"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT041",
+    "type": "1",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT077",
+    "type": "4",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "C9",
+    "line": 9
+   },
+   {
+    "code": "PLAT241",
+    "type": "2",
+    "level": "C",
+    "subject": "C20",
+    "line": 10
+   },
+   {
+    "code": "PLAT242",
+    "type": "2",
+    "level": "C",
+    "subject": "C23",
+    "line": 11
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT934",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O3W",
+    "line": 14
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O3W",
+    "line": 15
+   },
+   {
+    "code": "FORMU01",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "CELLZ01",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 35
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 36
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 37
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 38
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 39
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "G",
+    "subject": "CO1+O1W",
+    "line": 40
+   },
+   {
+    "code": "PLAT302",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 41
+   },
+   {
+    "code": "PLAT311",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 42
+   },
+   {
+    "code": "PLAT311",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 43
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#7",
+    "line": 44
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#10",
+    "line": 46
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#15",
+    "line": 48
+   },
+   {
+    "code": "PLAT710",
+    "type": "4",
+    "level": "G",
+    "subject": "#24",
+    "line": 50
+   },
+   {
+    "code": "PLAT720",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 52
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 53
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 54
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 9,
+   "G": 19
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3393211",
+  "doi": "10.1107/s1600536812027158",
+  "pubYear": "2012",
+  "title": "Poly[tetra-aqua-(μ(6)-9,10-dioxo-9,10-dihydro-anthracene-1,4,5,8-tetra-carboxyl-ato)dimanganese(II)].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3393211.1/e-68-0m957-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3393211.1/e-68-0m957-Isup2.hkl",
+  "key": "im2383",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?im2383",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C18 H12 Mn2 O14",
+  "fcf_rows": 1609,
+  "hashes": {
+   "cif": "7338dcb3dfc050882803b3fd406f738bd4fa5992843b38863431f56862e1a397",
+   "fcf": "d70b134ada23730a8e2b284478b770d93ee46c1be553dcec13cd32c5d9771e3b",
+   "html": "05b5ee6adcf081370f691d236a1cbc6da5fb0017fc957ea5da7f12af59c66baf"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0284,
+  "r1_paper": [
+   "0.028"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT088",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT222",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "MN1+O1",
+    "line": 9
+   },
+   {
+    "code": "PLAT232",
+    "type": "2",
+    "level": "C",
+    "subject": "MN1+O2",
+    "line": 10
+   },
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 11
+   },
+   {
+    "code": "PLAT002",
+    "type": "2",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT042",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 17
+   },
+   {
+    "code": "PLAT045",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 18
+   },
+   {
+    "code": "PLAT199",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 19
+   },
+   {
+    "code": "PLAT200",
+    "type": "1",
+    "level": "G",
+    "subject": "",
+    "line": 20
+   },
+   {
+    "code": "PLAT764",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 21
+   },
+   {
+    "code": "PLAT860",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 22
+   },
+   {
+    "code": "PLAT909",
+    "type": "3",
+    "level": "G",
+    "subject": "",
+    "line": 23
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 24
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 5,
+   "G": 11
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3343812",
+  "doi": "10.1107/s1600536812009580",
+  "pubYear": "2012",
+  "title": "catena-Poly[[[triaqua-cobalt(II)]-μ-10-methyl-phenothia-zine-3,7-dicarboxyl-ato] monohydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343812.1/e-68-0m402-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3343812.1/e-68-0m402-Isup2.hkl",
+  "key": "wm2597",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?wm2597",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C15 H17 Co N O8 S",
+  "fcf_rows": 3236,
+  "hashes": {
+   "cif": "5b8c2129e73c48ab4f146d1884ee85abdcc3be85a14e4866ac9a31055c71edca",
+   "fcf": "8c9651961e6ba70c86c9f594fe2af2e7dc86eb3440b26e019e350f8f296a28cd",
+   "html": "febfada28e3e5567afafaf7b48e8cc51615b4b7920a2d30893d01bf5de21f815"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.0,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.0428,
+  "r1_paper": [
+   "0.043"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT910",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 8
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 9
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 12
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 13
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 14
+   },
+   {
+    "code": "PLAT961",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 15
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 3,
+   "G": 4
+  },
+  "summary_verified": true
+ },
+ {
+  "pmcid": "PMC3414131",
+  "doi": "10.1107/s1600536812031297",
+  "pubYear": "2012",
+  "title": "Poly[[aqua-(μ(2)-4,4'-bipyridine-κ(2)N:N')[μ(3)-3-bromo-2-(carboxyl-atometh-yl)-benzoato-κ(3)O(1):O(1'):O(2)]cadmium] monohydrate].",
+  "cif": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3414131.1/e-68-m1071-sup1.cif",
+  "hkl": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3414131.1/e-68-m1071-Isup2.hkl",
+  "key": "hy2559",
+  "report": "https://scripts.iucr.org/cgi-bin/sendsup?hy2559",
+  "split": "test",
+  "block": "I",
+  "fcf_block": "I",
+  "formula": "C19 H17 Br Cd N2 O6",
+  "fcf_rows": 3122,
+  "hashes": {
+   "cif": "d088ce93290c7ef9b5929eac790d2ec755ee864c99326b3cb872cf7976d5c162",
+   "fcf": "798d2c063ecb9938b4a9b8f62c1cd47e6a8c6b5d5928ff27480c4a8ee84fe250",
+   "html": "90d815ba4321b4ae11d28c2911c0e398f44972c61da7fc41d9685641a471f5fc"
+  },
+  "article_and_editor_verified": true,
+  "max_axis_delta": 0.00039999999999906777,
+  "max_angle_delta": 0.0,
+  "R1_reported": 0.049,
+  "r1_paper": [
+   "0.049"
+  ],
+  "alerts": [
+   {
+    "code": "PLAT342",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 7
+   },
+   {
+    "code": "PLAT911",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 8
+   },
+   {
+    "code": "PLAT915",
+    "type": "3",
+    "level": "C",
+    "subject": "",
+    "line": 9
+   },
+   {
+    "code": "PLAT975",
+    "type": "2",
+    "level": "C",
+    "subject": "O3",
+    "line": 10
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O5",
+    "line": 11
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 12
+   },
+   {
+    "code": "PLAT976",
+    "type": "2",
+    "level": "C",
+    "subject": "O6",
+    "line": 13
+   },
+   {
+    "code": "REFLT03",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 16
+   },
+   {
+    "code": "PLAT004",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 27
+   },
+   {
+    "code": "PLAT005",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 28
+   },
+   {
+    "code": "PLAT007",
+    "type": "5",
+    "level": "G",
+    "subject": "",
+    "line": 29
+   },
+   {
+    "code": "PLAT912",
+    "type": "4",
+    "level": "G",
+    "subject": "",
+    "line": 30
+   }
+  ],
+  "report_counts": {
+   "A": 0,
+   "B": 0,
+   "C": 7,
+   "G": 5
+  },
+  "summary_verified": true
+ }
+]

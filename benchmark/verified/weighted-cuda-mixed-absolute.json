@@ -1,0 +1,40 @@
+{
+  "ariadnexl_version": "0.8.0",
+  "backend": "cuda-mixed",
+  "groups": 11492,
+  "contributions": 14574,
+  "parameters": 632,
+  "rank": 632,
+  "initial_objective": 12427.251508504392,
+  "objective": 12427.25149760087,
+  "domain_fractions": [
+    0.5896117417685997,
+    0.41038825823140024
+  ],
+  "domain_fraction_standard_uncertainties": [
+    0.0007002476377345576,
+    0.000700247637734558
+  ],
+  "same_parameters_max_abs_component_error": 1.1641532182693481e-09,
+  "same_parameters_max_abs_group_error": 1.1641532182693481e-09,
+  "same_parameters_max_abs_covariance_error": 1.3380789531947102e-14,
+  "same_parameters_max_abs_physical_covariance_error": 1.1911824337237226e-16,
+  "same_parameters_max_relative_singular_value_error": 8.159806164087513e-12,
+  "verified_weighting": {
+    "GooF": 1.0697261959106128,
+    "a": 0.05,
+    "anchor_scale": 28.26252029368785,
+    "archive": "weighting.json",
+    "b": 2.5,
+    "b_measured": 70.65630073421963,
+    "chi_squared": 12427.251497600862,
+    "chi_squared_sigma": 16732869.240707096,
+    "covariance": "conditional on the last frozen weights",
+    "cycles": 4,
+    "scheme": "frozen_weight_IRLS",
+    "units": "absolute",
+    "wR2": 0.13643895971605113
+  },
+  "verified_start_count": 1,
+  "selected_start": "reweighted"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ariadne-do": {
+      "command": "/absolute/path/to/ariadne-do/bin/ariadne-do",
+      "args": ["mcp", "--agent", "--root", "/absolute/path/to/project", "--allow-write"]
+    }
+  }
+}

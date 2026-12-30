@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; form-action 'none'">
+<title>Ariadne Do · 晶体视图</title>
+<style>
+:root{--ink:#161b34;--muted:#666d86;--accent:#5444b5;--line:#dddff0;--soft:#f4f4fc;--orange:#b9521c}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:14px/1.5 system-ui,-apple-system,"PingFang SC",sans-serif;letter-spacing:.005em;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;min-width:0;accent-color:var(--accent)}
+button,select{cursor:pointer}button,input[type=search],select,input[type=number]{border:1px solid var(--line);border-radius:7px;background:white;padding:7px 10px;transition:background .15s,border-color .15s}
+button:hover{background:var(--soft);border-color:#a4acd2}
+:focus-visible{outline:3px solid #8061d9;outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+button.active,button.primary{color:#fff;background:var(--accent);border-color:var(--accent)}
+button.link{color:var(--accent);border:none;background:none;padding:3px;font-weight:500}
+header{height:65px;display:flex;align-items:center;gap:15px;padding:0 23px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:720;letter-spacing:-.04em;font-size:20px;white-space:nowrap}
+.type{font-weight:550;font-size:13px;border-left:1px solid var(--line);padding:3px 0 3px 16px;color:var(--muted)}
+.fill{flex:1;min-width:0}header button{font-size:13px;white-space:nowrap}
+main{display:grid;grid-template-columns:minmax(0,1fr) 328px;height:calc(100dvh - 65px)}
+aside{overflow:auto;border-left:1px solid var(--line);scrollbar-width:thin}
+section{padding:18px 21px;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+h1,h2,h3,p,dl{margin:0}
+h1{font-size:18px;overflow-wrap:anywhere;letter-spacing:-.025em}
+h2{font-size:14px;font-weight:680}
+p,small,.meta,output{color:var(--muted);font-size:12px}
+.meta{margin:4px 0 0}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;font-size:11.5px;margin-top:11px}
+.cells span{overflow-wrap:anywhere}.cells b{font-weight:500;display:inline-block;color:var(--muted);width:14px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.controls{display:grid;gap:12px}.controls>label,.grid label{font-size:13px}
+.controls select{width:156px;font-size:13px;padding:6px 8px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px 6px}.grid label{display:flex;align-items:center;gap:7px;cursor:pointer}
+input[type=checkbox]{margin:0;width:15px;height:15px}input[type=range]{width:100%;min-width:48px;max-width:142px}
+input[type=number]{width:82px}input[type=search]{width:100%;font-size:13px}
+#stage{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 48% 43%,#ffffff,#f2f3fc 85%);min-height:260px}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#overlay{cursor:grab}#overlay:active{cursor:grabbing}
+#bar{display:flex;flex-wrap:wrap;gap:4px;position:absolute;top:18px;left:18px;border:1px solid var(--line);background:#fffffff0;border-radius:11px;padding:4px;box-shadow:0 2px 8px #18374c09;max-width:calc(100% - 36px)}
+#bar button{padding:4px 10px;border:0;min-width:32px;font-size:13px;border-radius:6px}
+#hint{position:absolute;bottom:15px;text-align:center;left:10%;width:80%;color:var(--muted);font-size:12px;pointer-events:none}
+#hover{position:absolute;pointer-events:none;padding:7px 11px;border-radius:7px;background:#15162ff0;color:white;font-size:12px;max-width:264px;white-space:pre-line;z-index:4}
+#render{position:absolute;top:24px;right:21px;border-radius:6px;font-size:11px;color:#676d8e;pointer-events:none}
+#searcharea{position:relative}
+#results{position:absolute;width:100%;background:white;border:1px solid var(--line);padding:3px;border-radius:7px;box-shadow:0 5px 18px #292d4a1a;z-index:3;max-height:200px;overflow:auto}
+#results button,.pick{font-size:13px;display:flex;width:100%;gap:8px;align-items:center;text-align:left;padding:7px 6px;border:0}
+#results button span{overflow-wrap:anywhere}
+.dot{width:11px;height:11px;border:1px solid #14243230;border-radius:50%;flex:none}
+#selected{margin:10px 0}
+.pick{padding-left:0;border-bottom:1px solid #ebedf6}
+.pick button{font-size:16px;padding:0 6px;border:0;color:#71808b}
+.pick b{overflow-wrap:anywhere;font-weight:590}
+.pick small{display:block;font-size:11px;white-space:pre-line;overflow-wrap:anywhere}
+.badge{display:block;flex:none;background:#fff1da;color:#9c4b18;border-radius:50%;width:21px;height:21px;text-align:center;line-height:21px;font-size:12px;font-weight:650}
+#readout{background:#eeeaff;border-radius:8px;padding:9px 12px;font-size:13px;margin-bottom:8px;color:var(--accent);display:grid;gap:3px;overflow-wrap:anywhere}
+#readout strong{font-size:16px;font-weight:640}
+#note{font-size:12px;color:#8d441d;white-space:pre-line}
+#pickbuttons{margin-top:12px;gap:6px}#pickbuttons button{flex:1;font-size:12px;padding:7px 4px}
+#legend{display:flex;flex-wrap:wrap;gap:5px 14px}#legend span{display:flex;align-items:center;gap:6px;color:#545f78;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:1030px){#render{display:none}main{grid-template-columns:minmax(0,1fr) 304px}#hint{font-size:11px}section{padding:14px 17px}}
+@media(max-width:745px){header{gap:7px;padding:0 12px;height:54px}.logo{font-size:17px}.logo svg{width:26px}.type,#hint{display:none}header button{font-size:12px;padding:6px 8px}main{display:flex;flex-direction:column;height:calc(100dvh - 54px)}#stage{height:53%;flex:none;min-height:215px}aside{border:0;border-top:1px solid var(--line);flex:1;display:flex;flex-direction:column}#measure{order:-1}#bar{top:9px;left:9px;max-width:calc(100% - 18px);padding:3px;gap:1px}#bar button{min-width:26px;font-size:12px;padding:3px 7px}section{padding:12px 16px}#selected .pick{padding:4px 0}}
+@media print{header button,#bar,#hint,#render,#pickbuttons,#searcharea,.controls,button{display:none}body{print-color-adjust:exact}main{height:79vh;grid-template-columns:1fr 260px}aside{overflow:visible}}
+::selection{background:#dacffd;color:#221945}
+#bar button.active,button.primary{box-shadow:0 1px 5px #4e3ba326}
+</style>
+</head>
+<body>
+<header>
+<div class="logo"><svg height="32" width="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m16 2 13 7v14l-13 7L3 23V9Z" fill="#5444b5"/><path d="m3 9 13 7 13-7M16 16v14M9.5 5.5l13 7v7L9.5 26.5" stroke="#decdff" stroke-width="1.5"/></svg>Ariadne Do</div>
+<span class="type" id="type">晶体视图</span><div class="fill"></div>
+<button id="reset" title="R">重置视角</button><button id="snapshot" class="primary">保存图片</button>
+</header>
+<main>
+<div id="stage">
+<canvas id="solid" aria-hidden="true"></canvas><canvas id="overlay" tabindex="0" aria-label="可旋转的晶体结构"></canvas>
+<div id="bar" aria-label="观察方向"></div>
+<span id="render"></span><div id="hover" hidden></div>
+<div id="hint">拖动旋转　·　滚轮缩放　·　Shift 拖动平移　·　单击选点</div>
+</div>
+<aside>
+<section><h1 id="name"></h1><div class="meta" id="summary"></div><div class="cells" id="cells"></div></section>
+<section id="direct" class="controls">
+<label class="row">表示方式<select id="style"><option value="ortep">位移椭球</option><option value="ball">球棍模型</option><option value="wire">线框模型</option><option value="polyhedra">配位多面体</option></select></label>
+<label class="row" id="probability">概率<input type="range" id="prob" min="1" max="99" value="50" step="1"><output id="percent">50%</output></label>
+<div class="grid">
+<label><input type="checkbox" id="cell">晶胞</label>
+<label id="hydrogen"><input type="checkbox" id="hydrogens" checked>氢原子</label>
+<label><input type="checkbox" id="labels">原子标记</label>
+<label><input type="checkbox" id="bonds" checked>化学键</label>
+</div>
+<p id="adpstatus"></p>
+</section>
+<section id="reciprocal" class="controls">
+<div class="row"><h2>倒易空间</h2><span id="origin" class="meta"></span></div>
+<label class="row">反射类型<select id="class"><option value="all">所有反射</option><option value="forbidden">消光位置</option><option value="negative">负强度</option><option value="overlap">重叠观测</option></select></label>
+<label class="row" id="domainrow">晶畴<select id="domain"><option value="all">全部</option></select></label>
+<div class="row"><label><input id="slice" type="checkbox"> 单层显示</label><input id="layer" aria-label="层号" type="number" step="1"></div>
+<div class="meta" id="equation"></div>
+<p id="obsnote"></p>
+</section>
+<section id="measure" class="controls">
+<div class="row"><h2 id="picktitle">选点与测量</h2><button id="clear" class="link" title="Esc">清空</button></div>
+<div id="searcharea"><input id="find" type="search" placeholder="搜索原子或对称码" aria-label="搜索"><div id="results" hidden></div></div>
+<div><div id="selected"></div><div id="readout" hidden></div><p id="empty">依次选择 2、3 或 4 个点，测量距离、键角或二面角。</p><p id="note"></p><div class="row" id="pickbuttons" hidden><button id="focus">居中</button><button id="copy">复制测量</button><button id="export">导出 JSON</button></div></div>
+</section>
+<section><div id="legend"></div><p id="status" style="margin-top:10px" aria-live="polite"></p></section>
+</aside>
+</main>
+<script id="scene" type="application/json"><!-- SCENE --></script>
+<script><!-- RENDERER --></script>
+<script><!-- VIEWER --></script>
+</body></html>

@@ -1,0 +1,32 @@
+[
+  {
+    "reference": "AriadneXL 0.8.0",
+    "backend": "cpu",
+    "restraint_types": 7,
+    "pseudo_observations": 22,
+    "max_abs_normalized_residual_error": 2.6867397195928788e-14,
+    "joint_diffraction_rank": 64,
+    "linked_rank": 65,
+    "invalid_controls_rejected": 4
+  },
+  {
+    "reference": "AriadneXL 0.8.0",
+    "backend": "cuda",
+    "restraint_types": 7,
+    "pseudo_observations": 22,
+    "max_abs_normalized_residual_error": 3.7969627442180354e-14,
+    "joint_diffraction_rank": 64,
+    "linked_rank": 65,
+    "invalid_controls_rejected": 4
+  },
+  {
+    "reference": "AriadneXL 0.8.0",
+    "backend": "cuda-mixed",
+    "restraint_types": 7,
+    "pseudo_observations": 22,
+    "max_abs_normalized_residual_error": 5.029310301551959e-14,
+    "joint_diffraction_rank": 64,
+    "linked_rank": 65,
+    "invalid_controls_rejected": 4
+  }
+]

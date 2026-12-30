@@ -1,0 +1,144 @@
+{
+  "brief": true,
+  "steps": [
+    {
+      "id": "preflight",
+      "tool": "ariadne_inspect",
+      "arguments": {
+        "path": "model.cif",
+        "hkl": "overlap.hkl",
+        "same_phase": true,
+        "hklf": 5,
+        "selection": 0.1,
+        "holdout": 0.1,
+        "seed": 1729,
+        "domain_fractions": "0.58962,0.41038"
+      }
+    },
+    {
+      "id": "sigma",
+      "tool": "ariadne_refine",
+      "when": {
+        "step": "preflight",
+        "state": "ready"
+      },
+      "arguments": {
+        "path": "model.cif",
+        "hkl": "overlap.hkl",
+        "same_phase": true,
+        "hklf": 5,
+        "selection": 0.1,
+        "holdout": 0.1,
+        "seed": 1729,
+        "domain_fractions": "0.58962,0.41038",
+        "out_dir": "sigma",
+        "refine_fractions": true
+      }
+    },
+    {
+      "id": "reported",
+      "tool": "ariadne_refine",
+      "when": {
+        "step": "preflight",
+        "state": "ready"
+      },
+      "arguments": {
+        "path": "model.cif",
+        "hkl": "overlap.hkl",
+        "same_phase": true,
+        "hklf": 5,
+        "selection": 0.1,
+        "holdout": 0.1,
+        "seed": 1729,
+        "domain_fractions": "0.58962,0.41038",
+        "out_dir": "reported",
+        "refine_fractions": true,
+        "joint_weights": "reported"
+      }
+    },
+    {
+      "id": "selection",
+      "tool": "ariadne_compare_fits",
+      "bindings": {
+        "path": {
+          "step": "reported",
+          "artifact": "out_dir"
+        },
+        "reference": {
+          "step": "sigma",
+          "artifact": "out_dir"
+        }
+      },
+      "arguments": {
+        "top": 6
+      }
+    },
+    {
+      "id": "sigma_review",
+      "tool": "ariadne_evidence",
+      "when": {
+        "step": "selection",
+        "state": "reference_stable"
+      },
+      "arguments": {
+        "topic": "review"
+      },
+      "bindings": {
+        "path": {
+          "step": "sigma",
+          "artifact": "out_dir"
+        }
+      }
+    },
+    {
+      "id": "reported_review",
+      "tool": "ariadne_evidence",
+      "when": {
+        "step": "selection",
+        "state": "trial_stable"
+      },
+      "arguments": {
+        "topic": "review"
+      },
+      "bindings": {
+        "path": {
+          "step": "reported",
+          "artifact": "out_dir"
+        }
+      }
+    },
+    {
+      "id": "sensitivity",
+      "tool": "ariadne_result",
+      "when": {
+        "step": "selection",
+        "state": "selection_uncertain"
+      },
+      "arguments": {
+        "section": "selection_families",
+        "limit": 6
+      },
+      "bindings": {
+        "result_id": {
+          "step": "selection",
+          "artifact": "result_id"
+        }
+      }
+    },
+    {
+      "id": "overlaps",
+      "tool": "ariadne_draw",
+      "when": {
+        "step": "selection",
+        "state": "selection_uncertain"
+      },
+      "arguments": {
+        "path": "model.cif",
+        "hkl": "overlap.hkl",
+        "hklf": 5,
+        "style": "reciprocal",
+        "output": "reciprocal.html"
+      }
+    }
+  ]
+}

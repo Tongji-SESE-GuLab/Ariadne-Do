@@ -1,0 +1,8 @@
+P 21 21 2 to P c c n [0.75, 0.75, 0.75] 26 new absences and 4 > 5 sigma
+special position, subgroups, site occupancy, original roles, 1 conflicting family
+P4 metric strain 0.00010001500150025322
+230 of 230 space groups. 8850 input sites with Cartesian tensors.
+P 21 21 2 to P c c n [0.75, 0.75, 0.75] 26 new absences and 4 > 5 sigma
+special position, subgroups, site occupancy, original roles, 1 conflicting family
+P4 metric strain 0.00010001500150025322
+auto 229 of 229 space groups. 8848 input sites with Cartesian tensors.

@@ -1,0 +1,23 @@
+{
+  "engine": "0.8.0",
+  "kernel": "Joint predictions at fixed fitted parameters, per-group vs batched",
+  "groups": 11492,
+  "contributions": 14574,
+  "max_intensity_difference": 0.0,
+  "reference": "AriadneXL direct final component predictions, unchanged model and group weights",
+  "before_ms": [
+    96569.20079199999,
+    122778.608167,
+    120673.55524999999
+  ],
+  "after_ms": [
+    297.552083,
+    310.391958,
+    194.35316699999998
+  ],
+  "median_ms": [
+    120673.55524999999,
+    297.552083
+  ],
+  "speedup": 405.5543958332834
+}
