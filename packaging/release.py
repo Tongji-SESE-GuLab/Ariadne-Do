@@ -16,7 +16,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = tomllib.loads((ROOT / "Cargo.toml").read_text())["package"]["version"]
 TARGETS = ("macos-arm64", "linux-x86_64-cuda", "source")
-DOCUMENTS = ("README.md", "agent.md", "LICENSE", "THIRD_PARTY.md", "install.sh",
+DOCUMENTS = ("README.md", "README.en.md", "agent.md", "LICENSE", "THIRD_PARTY.md", "install.sh",
              "docs/GOALS.md", "docs/CAPABILITIES.md", "docs/BUILD.md",
              "docs/RESULTS.md", "docs/alert-coverage.csv")
 COMMON_DIRS = ("licenses", "examples", "integrations/mcp", "benchmark/verified", "docs/screens")

@@ -1,5 +1,7 @@
 # Ariadne Do 0.3.0
 
+[English](README.en.md) · **简体中文**
+
 单晶结构解析、反射预处理、双晶联合精修与 checkCIF 复核工具。一个可执行文件提供 Rust CLI、交互式 TUI 和 MCP stdio。默认使用 AriadneXL 的结构与观测模型，兼容 CIF、SHELX INS/RES、HKLF 4/5、FCF、MTZ、XDS ASCII 和 Scalepack。
 
 [下载 v0.3.0](https://github.com/Tongji-SESE-GuLab/Ariadne-Do/releases/tag/v0.3.0)　[macOS · Apple Silicon](https://github.com/Tongji-SESE-GuLab/Ariadne-Do/releases/download/v0.3.0/ariadne-do-0.3.0-macos-arm64.zip) · [Linux · CUDA](https://github.com/Tongji-SESE-GuLab/Ariadne-Do/releases/download/v0.3.0/ariadne-do-0.3.0-linux-x86_64-cuda.tar.gz) · [源码](https://github.com/Tongji-SESE-GuLab/Ariadne-Do/releases/download/v0.3.0/ariadne-do-0.3.0-source.tar.gz) · [MCP 手册](agent.md)

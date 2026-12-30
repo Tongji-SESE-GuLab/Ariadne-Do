@@ -50,7 +50,7 @@ stage=$(mktemp -d "$prefix.new.XXXXXXXX")
 trap 'if [ -n "$stage" ]; then rm -rf -- "$stage"; fi' EXIT
 mkdir -p "$stage/bin"
 install -m 755 "$program" "$stage/bin/ariadne-do"
-for f in README.md LICENSE THIRD_PARTY.md docs licenses examples integrations agent.md install.sh PLATFORM "Ariadne Do.command"; do
+for f in README.md README.en.md LICENSE THIRD_PARTY.md docs licenses examples integrations agent.md install.sh PLATFORM "Ariadne Do.command"; do
     if [ -e "$src/$f" ]; then cp -R "$src/$f" "$stage/"; fi
 done
 if [ -f "$stage/Ariadne Do.command" ]; then chmod 755 "$stage/Ariadne Do.command"; fi
